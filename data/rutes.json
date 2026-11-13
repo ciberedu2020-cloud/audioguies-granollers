@@ -1,0 +1,1152 @@
+{
+ "mostra": true,
+ "rutes": [
+  {
+   "id": "muralisme",
+   "titol": {
+    "ca": "Ruta del muralisme",
+    "es": "Ruta del muralismo",
+    "en": "Muralism route",
+    "fr": "Parcours du muralisme"
+   },
+   "idiomes": [
+    "ca",
+    "es",
+    "en",
+    "fr"
+   ],
+   "durada_min": 50,
+   "distancia_km": 3.5,
+   "interior": false,
+   "tema": "art",
+   "zona": "roca",
+   "epoca": "contemporani",
+   "color": "#D9794A",
+   "foto": null,
+   "presentacio": {
+    "text": {
+     "ca": "Text de presentació de mostra de la ruta.",
+     "es": "Texto de presentación de muestra de la ruta.",
+     "en": "Sample presentation text for the route.",
+     "fr": "Texte de présentation d'exemple pour le parcours."
+    },
+    "audio": {
+     "ca": "audio/mostra.wav",
+     "es": "audio/mostra.wav",
+     "en": "audio/mostra.wav",
+     "fr": "audio/mostra.wav"
+    }
+   },
+   "parades": [
+    {
+     "id": "muralisme-1",
+     "nom": {
+      "ca": "Parada 1",
+      "es": "Parada 1",
+      "en": "Stop 1",
+      "fr": "Arrêt 1"
+     },
+     "lat": 41.612,
+     "lon": 2.2906,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "muralisme-2",
+     "nom": {
+      "ca": "Parada 2",
+      "es": "Parada 2",
+      "en": "Stop 2",
+      "fr": "Arrêt 2"
+     },
+     "lat": 41.6126,
+     "lon": 2.2914,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "muralisme-3",
+     "nom": {
+      "ca": "Parada 3",
+      "es": "Parada 3",
+      "en": "Stop 3",
+      "fr": "Arrêt 3"
+     },
+     "lat": 41.61272,
+     "lon": 2.2922,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "muralisme-4",
+     "nom": {
+      "ca": "Parada 4",
+      "es": "Parada 4",
+      "en": "Stop 4",
+      "fr": "Arrêt 4"
+     },
+     "lat": 41.6138,
+     "lon": 2.293,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "xemeneies",
+   "titol": {
+    "ca": "Ruta de les xemeneies",
+    "es": "Ruta de las chimeneas",
+    "en": "Chimney route",
+    "fr": "Parcours des cheminées"
+   },
+   "idiomes": [
+    "ca",
+    "es",
+    "en",
+    "fr"
+   ],
+   "durada_min": 90,
+   "distancia_km": 4.0,
+   "interior": false,
+   "tema": "industrial",
+   "zona": "ciutat",
+   "epoca": "contemporani",
+   "color": "#1B3A72",
+   "foto": null,
+   "presentacio": {
+    "text": {
+     "ca": "Text de presentació de mostra de la ruta.",
+     "es": "Texto de presentación de muestra de la ruta.",
+     "en": "Sample presentation text for the route.",
+     "fr": "Texte de présentation d'exemple pour le parcours."
+    },
+    "audio": {
+     "ca": "audio/mostra.wav",
+     "es": "audio/mostra.wav",
+     "en": "audio/mostra.wav",
+     "fr": "audio/mostra.wav"
+    }
+   },
+   "parades": [
+    {
+     "id": "xemeneies-1",
+     "nom": {
+      "ca": "Parada 1",
+      "es": "Parada 1",
+      "en": "Stop 1",
+      "fr": "Arrêt 1"
+     },
+     "lat": 41.614,
+     "lon": 2.2846,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "xemeneies-2",
+     "nom": {
+      "ca": "Parada 2",
+      "es": "Parada 2",
+      "en": "Stop 2",
+      "fr": "Arrêt 2"
+     },
+     "lat": 41.6146,
+     "lon": 2.2854,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "xemeneies-3",
+     "nom": {
+      "ca": "Parada 3",
+      "es": "Parada 3",
+      "en": "Stop 3",
+      "fr": "Arrêt 3"
+     },
+     "lat": 41.61472,
+     "lon": 2.2862,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "xemeneies-4",
+     "nom": {
+      "ca": "Parada 4",
+      "es": "Parada 4",
+      "en": "Stop 4",
+      "fr": "Arrêt 4"
+     },
+     "lat": 41.6158,
+     "lon": 2.287,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sereno",
+   "titol": {
+    "ca": "Ruta del sereno",
+    "es": "Ruta del sereno",
+    "en": "The night watchman route",
+    "fr": "Parcours du veilleur de nuit"
+   },
+   "idiomes": [
+    "ca",
+    "es",
+    "en"
+   ],
+   "durada_min": 60,
+   "distancia_km": 3.0,
+   "interior": false,
+   "tema": "industrial",
+   "zona": "roca",
+   "epoca": "contemporani",
+   "color": "#A8704F",
+   "foto": null,
+   "presentacio": {
+    "text": {
+     "ca": "Text de presentació de mostra de la ruta.",
+     "es": "Texto de presentación de muestra de la ruta.",
+     "en": "Sample presentation text for the route.",
+     "fr": "Texte de présentation d'exemple pour le parcours."
+    },
+    "audio": {
+     "ca": "audio/mostra.wav",
+     "es": "audio/mostra.wav",
+     "en": "audio/mostra.wav"
+    }
+   },
+   "parades": [
+    {
+     "id": "sereno-1",
+     "nom": {
+      "ca": "Parada 1",
+      "es": "Parada 1",
+      "en": "Stop 1",
+      "fr": "Arrêt 1"
+     },
+     "lat": 41.605,
+     "lon": 2.2886,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "sereno-2",
+     "nom": {
+      "ca": "Parada 2",
+      "es": "Parada 2",
+      "en": "Stop 2",
+      "fr": "Arrêt 2"
+     },
+     "lat": 41.6056,
+     "lon": 2.2894,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "sereno-3",
+     "nom": {
+      "ca": "Parada 3",
+      "es": "Parada 3",
+      "en": "Stop 3",
+      "fr": "Arrêt 3"
+     },
+     "lat": 41.60572,
+     "lon": 2.2902,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "sereno-4",
+     "nom": {
+      "ca": "Parada 4",
+      "es": "Parada 4",
+      "en": "Stop 4",
+      "fr": "Arrêt 4"
+     },
+     "lat": 41.6068,
+     "lon": 2.291,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "bombardejada",
+   "titol": {
+    "ca": "Granollers, ciutat bombardejada",
+    "es": "Granollers, ciudad bombardeada",
+    "en": "Granollers, a bombed city",
+    "fr": "Granollers, ville bombardée"
+   },
+   "idiomes": [
+    "ca",
+    "es",
+    "en",
+    "fr"
+   ],
+   "durada_min": 60,
+   "distancia_km": 3.0,
+   "interior": false,
+   "tema": "guerra",
+   "zona": "centre",
+   "epoca": "contemporani",
+   "color": "#1B3A72",
+   "foto": null,
+   "presentacio": {
+    "text": {
+     "ca": "Text de presentació de mostra de la ruta.",
+     "es": "Texto de presentación de muestra de la ruta.",
+     "en": "Sample presentation text for the route.",
+     "fr": "Texte de présentation d'exemple pour le parcours."
+    },
+    "audio": {
+     "ca": "audio/mostra.wav",
+     "es": "audio/mostra.wav",
+     "en": "audio/mostra.wav",
+     "fr": "audio/mostra.wav"
+    }
+   },
+   "parades": [
+    {
+     "id": "bombardejada-1",
+     "nom": {
+      "ca": "Parada 1",
+      "es": "Parada 1",
+      "en": "Stop 1",
+      "fr": "Arrêt 1"
+     },
+     "lat": 41.608,
+     "lon": 2.2916,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "bombardejada-2",
+     "nom": {
+      "ca": "Parada 2",
+      "es": "Parada 2",
+      "en": "Stop 2",
+      "fr": "Arrêt 2"
+     },
+     "lat": 41.6086,
+     "lon": 2.2924,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "bombardejada-3",
+     "nom": {
+      "ca": "Parada 3",
+      "es": "Parada 3",
+      "en": "Stop 3",
+      "fr": "Arrêt 3"
+     },
+     "lat": 41.60872,
+     "lon": 2.2932,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "bombardejada-4",
+     "nom": {
+      "ca": "Parada 4",
+      "es": "Parada 4",
+      "en": "Stop 4",
+      "fr": "Arrêt 4"
+     },
+     "lat": 41.6098,
+     "lon": 2.294,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "muralla",
+   "titol": {
+    "ca": "Ruta de la muralla",
+    "es": "Ruta de la muralla",
+    "en": "The city wall route",
+    "fr": "Parcours de la muraille"
+   },
+   "idiomes": [
+    "ca",
+    "es",
+    "en",
+    "fr"
+   ],
+   "durada_min": 60,
+   "distancia_km": 2.5,
+   "interior": false,
+   "tema": "medieval",
+   "zona": "centre",
+   "epoca": "medieval",
+   "color": "#D9794A",
+   "foto": null,
+   "presentacio": {
+    "text": {
+     "ca": "Text de presentació de mostra de la ruta.",
+     "es": "Texto de presentación de muestra de la ruta.",
+     "en": "Sample presentation text for the route.",
+     "fr": "Texte de présentation d'exemple pour le parcours."
+    },
+    "audio": {
+     "ca": "audio/mostra.wav",
+     "es": "audio/mostra.wav",
+     "en": "audio/mostra.wav",
+     "fr": "audio/mostra.wav"
+    }
+   },
+   "parades": [
+    {
+     "id": "muralla-1",
+     "nom": {
+      "ca": "Parada 1",
+      "es": "Parada 1",
+      "en": "Stop 1",
+      "fr": "Arrêt 1"
+     },
+     "lat": 41.609,
+     "lon": 2.2866,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "muralla-2",
+     "nom": {
+      "ca": "Parada 2",
+      "es": "Parada 2",
+      "en": "Stop 2",
+      "fr": "Arrêt 2"
+     },
+     "lat": 41.6096,
+     "lon": 2.2874,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "muralla-3",
+     "nom": {
+      "ca": "Parada 3",
+      "es": "Parada 3",
+      "en": "Stop 3",
+      "fr": "Arrêt 3"
+     },
+     "lat": 41.60972,
+     "lon": 2.2882,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "muralla-4",
+     "nom": {
+      "ca": "Parada 4",
+      "es": "Parada 4",
+      "en": "Stop 4",
+      "fr": "Arrêt 4"
+     },
+     "lat": 41.6108,
+     "lon": 2.289,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "adoberia",
+   "titol": {
+    "ca": "L'adoberia de Granollers",
+    "es": "La curtiduría de Granollers",
+    "en": "Granollers' tannery",
+    "fr": "La tannerie de Granollers"
+   },
+   "idiomes": [
+    "ca",
+    "es"
+   ],
+   "durada_min": 40,
+   "distancia_km": 0.5,
+   "interior": true,
+   "tema": "medieval",
+   "zona": "centre",
+   "epoca": "medieval",
+   "color": "#A8704F",
+   "foto": null,
+   "presentacio": {
+    "text": {
+     "ca": "Text de presentació de mostra de la ruta.",
+     "es": "Texto de presentación de muestra de la ruta.",
+     "en": "Sample presentation text for the route.",
+     "fr": "Texte de présentation d'exemple pour le parcours."
+    },
+    "audio": {
+     "ca": "audio/mostra.wav",
+     "es": "audio/mostra.wav"
+    }
+   },
+   "parades": [
+    {
+     "id": "adoberia-1",
+     "nom": {
+      "ca": "Parada 1",
+      "es": "Parada 1",
+      "en": "Stop 1",
+      "fr": "Arrêt 1"
+     },
+     "lat": 41.604,
+     "lon": 2.2856,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "adoberia-2",
+     "nom": {
+      "ca": "Parada 2",
+      "es": "Parada 2",
+      "en": "Stop 2",
+      "fr": "Arrêt 2"
+     },
+     "lat": 41.6046,
+     "lon": 2.2864,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "adoberia-3",
+     "nom": {
+      "ca": "Parada 3",
+      "es": "Parada 3",
+      "en": "Stop 3",
+      "fr": "Arrêt 3"
+     },
+     "lat": 41.60472,
+     "lon": 2.2872,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "termica",
+   "titol": {
+    "ca": "Visita tècnica a la tèrmica de Roca Umbert",
+    "es": "Visita técnica a la térmica de Roca Umbert",
+    "en": "Technical visit to the Roca Umbert thermal plant",
+    "fr": "Visite technique de la centrale thermique de Roca Umbert"
+   },
+   "idiomes": [
+    "ca",
+    "es"
+   ],
+   "durada_min": 60,
+   "distancia_km": 0.3,
+   "interior": true,
+   "tema": "industrial",
+   "zona": "roca",
+   "epoca": "contemporani",
+   "color": "#1B3A72",
+   "foto": null,
+   "presentacio": {
+    "text": {
+     "ca": "Text de presentació de mostra de la ruta.",
+     "es": "Texto de presentación de muestra de la ruta.",
+     "en": "Sample presentation text for the route.",
+     "fr": "Texte de présentation d'exemple pour le parcours."
+    },
+    "audio": {
+     "ca": "audio/mostra.wav",
+     "es": "audio/mostra.wav"
+    }
+   },
+   "parades": [
+    {
+     "id": "termica-1",
+     "nom": {
+      "ca": "Parada 1",
+      "es": "Parada 1",
+      "en": "Stop 1",
+      "fr": "Arrêt 1"
+     },
+     "lat": 41.616,
+     "lon": 2.2886,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "termica-2",
+     "nom": {
+      "ca": "Parada 2",
+      "es": "Parada 2",
+      "en": "Stop 2",
+      "fr": "Arrêt 2"
+     },
+     "lat": 41.6166,
+     "lon": 2.2894,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "termica-3",
+     "nom": {
+      "ca": "Parada 3",
+      "es": "Parada 3",
+      "en": "Stop 3",
+      "fr": "Arrêt 3"
+     },
+     "lat": 41.61672,
+     "lon": 2.2902,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "centre",
+   "titol": {
+    "ca": "Granollers, centre històric",
+    "es": "Granollers, casco histórico",
+    "en": "Granollers, historic centre",
+    "fr": "Granollers, centre historique"
+   },
+   "idiomes": [
+    "ca",
+    "es",
+    "en",
+    "fr"
+   ],
+   "durada_min": 60,
+   "distancia_km": 2.0,
+   "interior": false,
+   "tema": "centre",
+   "zona": "centre",
+   "epoca": "contemporani",
+   "color": "#D9794A",
+   "foto": null,
+   "presentacio": {
+    "text": {
+     "ca": "Text de presentació de mostra de la ruta.",
+     "es": "Texto de presentación de muestra de la ruta.",
+     "en": "Sample presentation text for the route.",
+     "fr": "Texte de présentation d'exemple pour le parcours."
+    },
+    "audio": {
+     "ca": "audio/mostra.wav",
+     "es": "audio/mostra.wav",
+     "en": "audio/mostra.wav",
+     "fr": "audio/mostra.wav"
+    }
+   },
+   "parades": [
+    {
+     "id": "centre-1",
+     "nom": {
+      "ca": "Parada 1",
+      "es": "Parada 1",
+      "en": "Stop 1",
+      "fr": "Arrêt 1"
+     },
+     "lat": 41.608,
+     "lon": 2.2886,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "centre-2",
+     "nom": {
+      "ca": "Parada 2",
+      "es": "Parada 2",
+      "en": "Stop 2",
+      "fr": "Arrêt 2"
+     },
+     "lat": 41.6086,
+     "lon": 2.2894,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "centre-3",
+     "nom": {
+      "ca": "Parada 3",
+      "es": "Parada 3",
+      "en": "Stop 3",
+      "fr": "Arrêt 3"
+     },
+     "lat": 41.60872,
+     "lon": 2.2902,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "centre-4",
+     "nom": {
+      "ca": "Parada 4",
+      "es": "Parada 4",
+      "en": "Stop 4",
+      "fr": "Arrêt 4"
+     },
+     "lat": 41.6098,
+     "lon": 2.291,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "centre-5",
+     "nom": {
+      "ca": "Parada 5",
+      "es": "Parada 5",
+      "en": "Stop 5",
+      "fr": "Arrêt 5"
+     },
+     "lat": 41.60944,
+     "lon": 2.2918,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav",
+      "es": "audio/mostra.wav",
+      "en": "audio/mostra.wav",
+      "fr": "audio/mostra.wav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cronica",
+   "titol": {
+    "ca": "Crònica sentimental del barri sota el Camí Ral",
+    "es": "Crónica sentimental del barrio bajo el Camí Ral",
+    "en": "A sentimental chronicle of the neighbourhood below the Camí Ral",
+    "fr": "Chronique sentimentale du quartier sous le Camí Ral"
+   },
+   "idiomes": [
+    "ca"
+   ],
+   "durada_min": 60,
+   "distancia_km": 3.0,
+   "interior": false,
+   "tema": "barri",
+   "zona": "barri",
+   "epoca": "contemporani",
+   "color": "#A8704F",
+   "foto": null,
+   "presentacio": {
+    "text": {
+     "ca": "Text de presentació de mostra de la ruta.",
+     "es": "Texto de presentación de muestra de la ruta.",
+     "en": "Sample presentation text for the route.",
+     "fr": "Texte de présentation d'exemple pour le parcours."
+    },
+    "audio": {
+     "ca": "audio/mostra.wav"
+    }
+   },
+   "parades": [
+    {
+     "id": "cronica-1",
+     "nom": {
+      "ca": "Parada 1",
+      "es": "Parada 1",
+      "en": "Stop 1",
+      "fr": "Arrêt 1"
+     },
+     "lat": 41.603,
+     "lon": 2.2926,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "cronica-2",
+     "nom": {
+      "ca": "Parada 2",
+      "es": "Parada 2",
+      "en": "Stop 2",
+      "fr": "Arrêt 2"
+     },
+     "lat": 41.6036,
+     "lon": 2.2934,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "cronica-3",
+     "nom": {
+      "ca": "Parada 3",
+      "es": "Parada 3",
+      "en": "Stop 3",
+      "fr": "Arrêt 3"
+     },
+     "lat": 41.60372,
+     "lon": 2.2942,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav"
+     }
+    },
+    {
+     "id": "cronica-4",
+     "nom": {
+      "ca": "Parada 4",
+      "es": "Parada 4",
+      "en": "Stop 4",
+      "fr": "Arrêt 4"
+     },
+     "lat": 41.6048,
+     "lon": 2.295,
+     "foto": null,
+     "text": {
+      "ca": "Text de mostra de la parada. Aquí aniria la transcripció de l'àudio.",
+      "es": "Texto de muestra de la parada. Aquí iría la transcripción del audio.",
+      "en": "Sample text for the stop. The audio transcript would go here.",
+      "fr": "Texte d'exemple de l'arrêt. La transcription de l'audio irait ici."
+     },
+     "audio": {
+      "ca": "audio/mostra.wav"
+     }
+    }
+   ]
+  }
+ ]
+}

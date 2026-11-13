@@ -1,0 +1,22 @@
+{
+  "id": "./index.html",
+  "name": "Audioguies de Granollers",
+  "short_name": "Audioguies",
+  "description": "Audioguies gratuïtes per descobrir Granollers caminant.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBEBB7",
+  "theme_color": "#1B3A72",
+  "lang": "ca",
+  "dir": "ltr",
+  "categories": ["travel", "education", "entertainment"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

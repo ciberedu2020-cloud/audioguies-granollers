@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Audioguies de Granollers</title>
+<meta name="theme-color" content="#1B3A72">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Audioguies">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+:root{
+  --blau:#1B3A72; --blau-f:#122a55; --terra:#E08A5A; --terra-f:#FBE0CF; --sorra-f:#F6D9BE; --ocre:#E9CE7C;
+  --grad:linear-gradient(135deg,#D9794A,#3A2E2E); --crema:#FBEBB7; --paper:#FFF8E1; --text:#3A2E2E; --gris:#6e5a4a; --linia:#E3D198;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--crema) url(img/fons-granulat.jpg) repeat;background-size:480px;color:var(--text);min-height:100vh;padding-bottom:env(safe-area-inset-bottom)}
+button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
+.app{max-width:600px;margin:0 auto;min-height:100vh}
+header.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;background:var(--blau);color:#fff;padding:calc(10px + env(safe-area-inset-top)) 14px 10px}
+header.top h1{font-size:18px;font-weight:700;flex:1;line-height:1.2}
+header.top .back{width:40px;height:40px;border-radius:20px;font-size:22px;color:#fff}
+header.top .back:active{background:rgba(255,255,255,.2)}
+header.top select{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:6px 8px;font:inherit}
+header.top select option{color:#000}
+main{padding:16px}
+h2{font-size:22px;line-height:1.2;margin:4px 0 10px}
+h3{font-size:17px;margin:18px 0 8px}
+p{margin:6px 0}
+.mut{color:var(--gris);font-size:14px}
+.btn{display:block;width:100%;padding:14px 16px;border-radius:12px;font-weight:700;text-align:center;background:var(--blau);color:#fff;min-height:48px}
+.btn:active{background:var(--blau-f)}
+.btn.sec{background:var(--terra-f);color:#7a3515;border:2px solid var(--terra)}
+.btn.line{background:var(--paper);color:var(--blau);border:2px solid var(--blau)}
+.btn.sm{display:inline-block;width:auto;padding:8px 14px;min-height:40px;font-size:15px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.card{padding:0;background:var(--paper);border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.1);margin-bottom:12px;display:block;width:100%;text-align:left}
+.card .ph{background:var(--grad);height:92px;display:flex;align-items:flex-end;padding:10px 14px;color:#fff;font-weight:700;font-size:18px;line-height:1.15;text-shadow:0 1px 3px rgba(0,0,0,.4);background-size:cover}
+.card .bd{padding:10px 14px 12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip{font-size:13px;background:var(--sorra-f);color:#7a4217;border-radius:20px;padding:2px 10px}
+.chip.v{background:var(--terra-f);color:#7a3515}
+.chip.no{background:#eee;color:#666}
+.hero{background:var(--paper);border-radius:16px;padding:18px;margin-bottom:16px;overflow:hidden;border-left:6px solid var(--terra);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.hero p{font-size:15px}
+.hero .btn{margin-top:12px}
+.ph-route{background:var(--grad);height:170px;border-radius:14px;display:flex;align-items:flex-end;padding:14px;color:#fff;font-size:13px;margin-bottom:12px}
+.box{background:var(--paper);border-radius:14px;padding:14px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.seg{display:flex;gap:8px}
+.seg button{flex:1;padding:10px 8px;border-radius:10px;border:2px solid var(--linia);background:var(--paper);font-weight:600;min-height:48px}
+.seg button.on{border-color:var(--blau);background:#E4EAF6;color:var(--blau)}
+label.sel{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:15px}
+label.sel select{padding:6px;border-radius:8px;border:1px solid var(--linia);font:inherit}
+.parada{display:flex;gap:12px;align-items:center;background:var(--paper);border-radius:12px;padding:10px 12px;margin-bottom:8px;box-shadow:0 1px 2px rgba(0,0,0,.08);width:100%;text-align:left;min-height:56px}
+.parada .n{flex:none;width:34px;height:34px;border-radius:17px;background:var(--blau);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.parada.done .n{background:var(--terra);color:#7a3515}
+.parada .t{flex:1}
+#map{height:260px;border-radius:14px;margin:10px 0;z-index:1}
+.stophead{display:flex;gap:14px;align-items:flex-start;margin:4px 0 6px}
+.thumb{position:relative;flex:none;width:34%;max-width:140px;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:var(--grad);box-shadow:0 1px 4px rgba(0,0,0,.25);padding:0}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.ph3{position:absolute;left:8px;bottom:8px;color:#fff;font-size:12px}
+.zoom{position:absolute;right:6px;bottom:6px;width:30px;height:30px;border-radius:15px;background:rgba(58,46,46,.8);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px}
+details.txt{background:var(--paper);border-radius:12px;padding:0 14px;margin:8px 0;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+details.txt summary{padding:12px 0;font-weight:600;min-height:48px;color:var(--blau);cursor:pointer}
+details.txt p{padding-bottom:12px}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(30,22,22,.94);display:flex;overflow:auto;padding:12px}
+.lightbox .pic{margin:auto;flex:none;aspect-ratio:3/4;width:min(100%,calc((100vh - 24px) * .75));border-radius:8px;background:var(--grad);object-fit:contain;display:block;cursor:zoom-in;color:#fff}
+.lightbox .pic.z{width:min(250vw,1400px);cursor:zoom-out;object-fit:cover}
+.lightbox .x{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;width:44px;height:44px;border-radius:22px;background:var(--paper);color:var(--text);font-size:22px;z-index:101}
+.nav{background:var(--paper);border-radius:14px;padding:12px 14px;display:flex;gap:14px;align-items:center;margin:10px 0;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.nav.here{background:var(--terra-f);outline:2px solid var(--terra)}
+.nav .arrow{flex:none;width:70px;height:70px;border-radius:35px;background:var(--crema);position:relative;display:flex;align-items:center;justify-content:center}
+.nav .arrow svg{width:46px;height:46px;transition:transform .15s linear}
+.nav .dist{font-size:28px;font-weight:800;color:var(--blau);line-height:1}
+.track{display:flex;align-items:center;gap:12px;background:var(--paper);border-radius:12px;padding:10px 12px;margin-bottom:8px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.track.on{outline:2px solid var(--blau)}
+.track .t{flex:1;font-weight:600}
+.play{flex:none;width:48px;height:48px;border-radius:24px;background:var(--blau);color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center}
+.bar{height:6px;background:var(--linia);border-radius:3px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:var(--terra)}
+.opt{display:block;width:100%;text-align:left;padding:14px;margin-bottom:8px;border-radius:12px;background:var(--paper);border:2px solid var(--linia);font-weight:600;min-height:52px}
+.opt:active,.opt.on{border-color:var(--blau);background:#E4EAF6}
+.fchips{display:flex;flex-wrap:wrap;gap:8px}
+.fchip{padding:9px 14px;border-radius:22px;border:2px solid var(--linia);background:var(--paper);font-weight:600;min-height:44px}
+.fchip b{display:inline-block;margin-left:4px;font-size:13px;background:var(--sorra-f);border-radius:10px;padding:0 7px;color:#7a3515}
+.fchip.on{border-color:var(--blau);background:var(--blau);color:#fff}
+.fchip.on b{background:#fff;color:var(--blau)}
+.fchip.off{opacity:.4}
+.prog{display:flex;gap:6px;margin:6px 0 14px}
+.prog i{flex:1;height:6px;border-radius:3px;background:var(--linia)}
+.prog i.on{background:var(--blau)}
+.msg{background:var(--sorra-f);border-radius:10px;padding:10px 12px;font-size:14px;margin:8px 0;color:#5a3010}
+.why{font-size:14px;color:var(--gris)}
+.best{border:3px solid var(--terra)}
+.toast{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:50;max-width:576px;margin:0 auto;background:var(--blau);color:#fff;padding:12px 14px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+footer{padding:20px 16px 30px;text-align:center}
+footer a,footer button{color:var(--blau);text-decoration:underline;font-size:14px}
+.demo{background:var(--paper)3cd;border:2px dashed #c9a100;border-radius:10px;padding:8px 12px;font-size:14px;margin:8px 0}
+:focus-visible{outline:3px solid #d62828;outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <button class="back" id="back" aria-label="←" hidden>←</button>
+    <h1 id="title">Audioguies de Granollers</h1>
+    <select id="lang" aria-label="Idioma"></select>
+  </header>
+  <main id="main"></main>
+  <footer id="foot"></footer>
+</div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>
+"use strict";
+/* ============ TEXTOS DE LA INTERFÍCIE (ca, es, en, fr) — traduccions provisionals, cal revisar-les ============ */
+const UI={
+ ca:{app:"Audioguies de Granollers",read:"Llegir el text d'aquesta parada",zoom:"Ampliar la foto",close:"Tancar",dl:"Descarregar la ruta per fer-la sense connexió",dling:"Descarregant…",dldone:"Ruta descarregada: funciona sense connexió (el mapa necessita internet).",dlx:"Esborrar la descàrrega",dlerr:"No s'ha pogut descarregar. Torneu-ho a provar amb connexió.",heroT:"Granollers, parada a parada",tag:"Passegeu per la ciutat i escolteu què va passar a cada racó.",find:"Ajuda'm a triar una ruta",all:"Rutes",min:"min",km:"km",int:"Interior",ext:"Exterior",langs:"Idiomes",start:"Començar la ruta",mode:"Com voleu escoltar les parades?",auto:"Automàtic",manual:"Manual",autoD:"L'àudio sona sol quan arribeu a cada parada (cal tenir l'app oberta i la pantalla encesa).",manualD:"Vosaltres decidiu quan escoltar cada parada.",radius:"Distància d'activació",stops:"Parades",stop:"Parada",listen:"Escoltar",pause:"Pausa",again:"Tornar a escoltar",next:"Parada següent",prev:"Parada anterior",here:"Ja hi sou!",follow:"Seguiu la fletxa",toward:"Cap al",noCompass:"No tenim la brúixola d'aquest mòbil. La fletxa va respecte al nord (amunt).",locDenied:"No teniu permès l'accés a la ubicació. Activeu-la a la configuració del mòbil i del navegador.",locWait:"Encara no trobem on sou. Proveu-ho en un lloc més obert.",accur:"Precisió de la ubicació: uns",intro:"Presentació de la ruta",tracks:"Àudios d'aquesta parada",map:"Mapa",demo:"Mode prova (toqueu el mapa per simular on sou)",demoOn:"Mode prova activat: toqueu el mapa per moure-us.",privacy:"Aquesta app no recull cap dada. La ubicació només es fa servir al vostre mòbil per saber quant us falta per arribar.",notIn:"No disponible en el vostre idioma; s'escolta en",availIn:"Disponible en",q:"Triar una ruta",skip:"Veure-les totes",back:"Enrere",results:"Us recomanem",why:"Per què",restart:"Tornar a començar",qs:[["Què voleu descobrir?",[["centre","El centre de la ciutat"],["medieval","La història medieval"],["industrial","El patrimoni industrial"],["guerra","La guerra i la memòria"],["art","L'art al carrer"],["barri","La vida d'un barri"],["tradicions","Tradicions i llegendes"],["","Em és igual, sorpreneu-me"]]],["Quant de temps teniu?",[["30","Fins a 30 minuts"],["60","Fins a 1 hora"],["90","Fins a 1 hora i mitja"],["999","Tot el temps del món"]]],["Voleu veure interiors?",[["int","Sí, entrar a edificis"],["ext","No, millor passejar a l'aire lliure"],["","Em és igual"]]],["Quant voleu caminar?",[["1","Gairebé gens"],["3","Una passejada tranquil·la"],["99","No em fa res caminar"]]]],rt:{tema:"coincideix amb el que voleu descobrir",temps:"encaixa amb el vostre temps",int:"té visita a interiors",ext:"es fa a l'aire lliure",cam:"el recorregut és curt",lang:"no té àudio en el vostre idioma"},tema:{centre:"centre",medieval:"medieval",industrial:"industrial",guerra:"guerra",art:"art",barri:"barri",tradicions:"tradicions"},done:"Heu arribat al final de la ruta!",sample:"DADES DE MOSTRA: els continguts i les coordenades són inventats."},
+ es:{app:"Audioguías de Granollers",read:"Leer el texto de esta parada",zoom:"Ampliar la foto",close:"Cerrar",dl:"Descargar la ruta para hacerla sin conexión",dling:"Descargando…",dldone:"Ruta descargada: funciona sin conexión (el mapa necesita internet).",dlx:"Borrar la descarga",dlerr:"No se ha podido descargar. Volved a probar con conexión.",heroT:"Granollers, parada a parada",tag:"Pasead por la ciudad y escuchad qué pasó en cada rincón.",find:"Ayúdame a elegir una ruta",all:"Rutas",min:"min",km:"km",int:"Interior",ext:"Exterior",langs:"Idiomas",start:"Empezar la ruta",mode:"¿Cómo queréis escuchar las paradas?",auto:"Automático",manual:"Manual",autoD:"El audio suena solo al llegar a cada parada (hay que tener la app abierta y la pantalla encendida).",manualD:"Vosotros decidís cuándo escuchar cada parada.",radius:"Distancia de activación",stops:"Paradas",stop:"Parada",listen:"Escuchar",pause:"Pausa",again:"Volver a escuchar",next:"Siguiente parada",prev:"Parada anterior",here:"¡Ya estáis!",follow:"Seguid la flecha",toward:"Hacia el",noCompass:"No tenemos la brújula de este móvil. La flecha va respecto al norte (arriba).",locDenied:"No habéis permitido el acceso a la ubicación. Activadla en los ajustes del móvil y del navegador.",locWait:"Aún no encontramos dónde estáis. Probad en un lugar más abierto.",accur:"Precisión de la ubicación: unos",intro:"Presentación de la ruta",tracks:"Audios de esta parada",map:"Mapa",demo:"Modo prueba (tocad el mapa para simular dónde estáis)",demoOn:"Modo prueba activado: tocad el mapa para moveros.",privacy:"Esta app no recoge ningún dato. La ubicación solo se usa en vuestro móvil para saber cuánto falta para llegar.",notIn:"No disponible en vuestro idioma; se escucha en",availIn:"Disponible en",q:"Elegir una ruta",skip:"Verlas todas",back:"Atrás",results:"Os recomendamos",why:"Por qué",restart:"Empezar de nuevo",qs:[["¿Qué queréis descubrir?",[["centre","El centro de la ciudad"],["medieval","La historia medieval"],["industrial","El patrimonio industrial"],["guerra","La guerra y la memoria"],["art","El arte en la calle"],["barri","La vida de un barrio"],["tradicions","Tradiciones y leyendas"],["","Me da igual, sorprendedme"]]],["¿Cuánto tiempo tenéis?",[["30","Hasta 30 minutos"],["60","Hasta 1 hora"],["90","Hasta 1 hora y media"],["999","Todo el tiempo del mundo"]]],["¿Queréis ver interiores?",[["int","Sí, entrar en edificios"],["ext","No, mejor pasear al aire libre"],["","Me da igual"]]],["¿Cuánto queréis caminar?",[["1","Casi nada"],["3","Un paseo tranquilo"],["99","No me importa caminar"]]]],rt:{tema:"coincide con lo que queréis descubrir",temps:"encaja con vuestro tiempo",int:"incluye visita a interiores",ext:"se hace al aire libre",cam:"el recorrido es corto",lang:"no tiene audio en vuestro idioma"},tema:{centre:"centro",medieval:"medieval",industrial:"industrial",guerra:"guerra",art:"arte",barri:"barrio",tradicions:"tradiciones"},done:"¡Habéis llegado al final de la ruta!",sample:"DATOS DE MUESTRA: los contenidos y las coordenadas son inventados."},
+ en:{app:"Granollers Audio Guides",read:"Read this stop's text",zoom:"Enlarge photo",close:"Close",dl:"Download the route to use it offline",dling:"Downloading…",dldone:"Route downloaded: works offline (the map needs internet).",dlx:"Delete download",dlerr:"Download failed. Try again with a connection.",heroT:"Granollers, stop by stop",tag:"Walk around town and hear what happened in every corner.",find:"Help me choose a route",all:"Routes",min:"min",km:"km",int:"Indoors",ext:"Outdoors",langs:"Languages",start:"Start the route",mode:"How do you want to listen to the stops?",auto:"Automatic",manual:"Manual",autoD:"Audio plays by itself when you reach each stop (keep the app open and the screen on).",manualD:"You decide when to listen to each stop.",radius:"Trigger distance",stops:"Stops",stop:"Stop",listen:"Listen",pause:"Pause",again:"Listen again",next:"Next stop",prev:"Previous stop",here:"You're here!",follow:"Follow the arrow",toward:"Towards",noCompass:"This phone has no compass. The arrow points relative to north (up).",locDenied:"Location access is not allowed. Turn it on in your phone and browser settings.",locWait:"We can't find you yet. Try somewhere more open.",accur:"Location accuracy: about",intro:"Route introduction",tracks:"Audio for this stop",map:"Map",demo:"Test mode (tap the map to simulate where you are)",demoOn:"Test mode on: tap the map to move.",privacy:"This app collects no data. Your location is only used on your phone to tell you how far the next stop is.",notIn:"Not available in your language; playing in",availIn:"Available in",q:"Choose a route",skip:"See them all",back:"Back",results:"We recommend",why:"Why",restart:"Start over",qs:[["What do you want to discover?",[["centre","The city centre"],["medieval","Medieval history"],["industrial","Industrial heritage"],["guerra","War and memory"],["art","Street art"],["barri","Life in a neighbourhood"],["tradicions","Traditions and legends"],["","Don't mind, surprise me"]]],["How much time do you have?",[["30","Up to 30 minutes"],["60","Up to 1 hour"],["90","Up to 1.5 hours"],["999","All the time in the world"]]],["Do you want to see interiors?",[["int","Yes, go inside buildings"],["ext","No, I prefer the outdoors"],["","Don't mind"]]],["How much do you want to walk?",[["1","Hardly at all"],["3","A relaxed stroll"],["99","I don't mind walking"]]]],rt:{tema:"matches what you want to discover",temps:"fits your time",int:"includes indoor visits",ext:"is outdoors",cam:"the walk is short",lang:"has no audio in your language"},tema:{centre:"centre",medieval:"medieval",industrial:"industrial",guerra:"war",art:"art",barri:"neighbourhood",tradicions:"traditions"},done:"You've reached the end of the route!",sample:"SAMPLE DATA: contents and coordinates are made up."},
+ fr:{app:"Audioguides de Granollers",read:"Lire le texte de cet arrêt",zoom:"Agrandir la photo",close:"Fermer",dl:"Télécharger le parcours pour l'utiliser hors connexion",dling:"Téléchargement…",dldone:"Parcours téléchargé : fonctionne hors connexion (la carte a besoin d'internet).",dlx:"Supprimer le téléchargement",dlerr:"Échec du téléchargement. Réessayez avec une connexion.",heroT:"Granollers, arrêt après arrêt",tag:"Promenez-vous en ville et écoutez ce qui s'est passé à chaque coin de rue.",find:"Aidez-moi à choisir un parcours",all:"Parcours",min:"min",km:"km",int:"Intérieur",ext:"Extérieur",langs:"Langues",start:"Commencer le parcours",mode:"Comment voulez-vous écouter les arrêts ?",auto:"Automatique",manual:"Manuel",autoD:"L'audio démarre tout seul en arrivant à chaque arrêt (gardez l'appli ouverte et l'écran allumé).",manualD:"Vous décidez quand écouter chaque arrêt.",radius:"Distance de déclenchement",stops:"Arrêts",stop:"Arrêt",listen:"Écouter",pause:"Pause",again:"Réécouter",next:"Arrêt suivant",prev:"Arrêt précédent",here:"Vous y êtes !",follow:"Suivez la flèche",toward:"Vers le",noCompass:"Ce téléphone n'a pas de boussole. La flèche indique le nord (en haut).",locDenied:"L'accès à la localisation n'est pas autorisé. Activez-le dans les réglages du téléphone et du navigateur.",locWait:"Nous ne vous trouvons pas encore. Essayez dans un endroit plus dégagé.",accur:"Précision de la position : environ",intro:"Présentation du parcours",tracks:"Audios de cet arrêt",map:"Carte",demo:"Mode test (touchez la carte pour simuler votre position)",demoOn:"Mode test activé : touchez la carte pour vous déplacer.",privacy:"Cette appli ne collecte aucune donnée. Votre position n'est utilisée que sur votre téléphone pour indiquer la distance jusqu'à l'arrêt.",notIn:"Non disponible dans votre langue ; lecture en",availIn:"Disponible en",q:"Choisir un parcours",skip:"Tout voir",back:"Retour",results:"Nous vous recommandons",why:"Pourquoi",restart:"Recommencer",qs:[["Que voulez-vous découvrir ?",[["centre","Le centre-ville"],["medieval","L'histoire médiévale"],["industrial","Le patrimoine industriel"],["guerra","La guerre et la mémoire"],["art","L'art dans la rue"],["barri","La vie d'un quartier"],["tradicions","Traditions et légendes"],["","Peu importe, surprenez-moi"]]],["De combien de temps disposez-vous ?",[["30","Jusqu'à 30 minutes"],["60","Jusqu'à 1 heure"],["90","Jusqu'à 1 h 30"],["999","Tout le temps du monde"]]],["Voulez-vous visiter des intérieurs ?",[["int","Oui, entrer dans les bâtiments"],["ext","Non, plutôt en plein air"],["","Peu importe"]]],["Combien voulez-vous marcher ?",[["1","Presque pas"],["3","Une promenade tranquille"],["99","Marcher ne me dérange pas"]]]],rt:{tema:"correspond à ce que vous voulez découvrir",temps:"convient à votre temps",int:"comprend des visites d'intérieurs",ext:"se fait en plein air",cam:"le trajet est court",lang:"n'a pas d'audio dans votre langue"},tema:{centre:"centre",medieval:"médiéval",industrial:"industriel",guerra:"guerre",art:"art",barri:"quartier",tradicions:"traditions"},done:"Vous êtes arrivés à la fin du parcours !",sample:"DONNÉES D'EXEMPLE : contenus et coordonnées inventés."}
+};
+const LANGS={ca:"Català",es:"Castellano",en:"English",fr:"Français"};
+
+/* ============ ESTAT ============ */
+const $=s=>document.querySelector(s);
+const RAD=Math.PI/180;
+const G={lang:"ca",view:"home",routes:[],route:null,si:0,mode:"auto",radius:25,pos:null,acc:null,heading:null,
+  watch:null,ori:false,err:null,done:new Set(),demo:false,map:null,uMark:null,uAcc:null,rec:{tema:"",zona:""},playing:null,wake:null};
+try{const l=localStorage.getItem("ag-lang");if(l&&UI[l])G.lang=l;else{const n=(navigator.language||"ca").slice(0,2);if(UI[n])G.lang=n}}catch(e){}
+const t=k=>UI[G.lang][k];
+const tx=o=>o?(o[G.lang]||o.ca||Object.values(o)[0]):"";
+const effLang=r=>r.idiomes.includes(G.lang)?G.lang:r.idiomes[0];
+const A=new Audio();A.preload="none";
+
+/* ============ GEO ============ */
+function dist(a,b){const R=6371000,dLa=(b.lat-a.lat)*RAD,dLo=(b.lon-a.lon)*RAD;const h=Math.sin(dLa/2)**2+Math.cos(a.lat*RAD)*Math.cos(b.lat*RAD)*Math.sin(dLo/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+function bearing(a,b){const y=Math.sin((b.lon-a.lon)*RAD)*Math.cos(b.lat*RAD),x=Math.cos(a.lat*RAD)*Math.sin(b.lat*RAD)-Math.sin(a.lat*RAD)*Math.cos(b.lat*RAD)*Math.cos((b.lon-a.lon)*RAD);return(Math.atan2(y,x)/RAD+360)%360}
+const fmtD=d=>d>=1000?(d/1000).toFixed(1).replace(".",",")+" km":Math.round(d)+" m";
+const WIND=["N","NE","E","SE","S","SO","O","NO"];const windName=b=>WIND[Math.round(b/45)%8];
+
+function onOri(e){
+  let h=null;
+  if(typeof e.webkitCompassHeading==="number"&&e.webkitCompassHeading>=0)h=e.webkitCompassHeading;
+  else if(e.alpha!=null&&e.beta!=null&&e.gamma!=null&&(e.absolute||e.type==="deviceorientationabsolute")){
+    const a=e.alpha*RAD,b=e.beta*RAD,g=e.gamma*RAD;
+    const cA=Math.cos(a),sA=Math.sin(a),sB=Math.sin(b),cB=Math.cos(b),cG=Math.cos(g),sG=Math.sin(g);
+    const rA=-cA*sG-sA*sB*cG,rB=-sA*sG+cA*sB*cG;
+    let x=Math.atan(rA/rB);if(rB<0)x+=Math.PI;else if(rA<0)x+=2*Math.PI;h=x/RAD;
+  }
+  if(h==null||isNaN(h))return;
+  h=(h+((screen.orientation&&screen.orientation.angle)||0)+360)%360;
+  if(G.heading==null)G.heading=h;else{const d=((h-G.heading)%360+540)%360-180;G.heading=(G.heading+d*0.25+360)%360}
+  updateNav();
+}
+function startOri(){
+  if(G.ori)return;
+  const add=()=>{G.ori=true;if("ondeviceorientationabsolute" in window)addEventListener("deviceorientationabsolute",onOri,true);else addEventListener("deviceorientation",onOri,true)};
+  if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==="function"){DeviceOrientationEvent.requestPermission().then(r=>{if(r==="granted")add()}).catch(()=>{})}
+  else if(window.DeviceOrientationEvent)add();
+}
+function startGeo(){
+  if(G.watch!=null||G.demo)return;
+  if(!("geolocation" in navigator)){G.err=t("locWait");return}
+  G.watch=navigator.geolocation.watchPosition(p=>{G.err=null;setPos(p.coords.latitude,p.coords.longitude,p.coords.accuracy)},e=>{
+    if(e.code===1){G.err=t("locDenied");stopGeo()}else if(!G.pos)G.err=t("locWait");updateNav();
+  },{enableHighAccuracy:true,maximumAge:3000,timeout:30000});
+}
+function stopGeo(){if(G.watch!=null){navigator.geolocation.clearWatch(G.watch);G.watch=null}}
+async function keepAwake(){try{if("wakeLock" in navigator)G.wake=await navigator.wakeLock.request("screen")}catch(e){}}
+function setPos(lat,lon,acc){G.pos={lat,lon};G.acc=acc;updateNav();checkTrigger()}
+
+/* ============ ÀUDIO ============ */
+function unlockAudio(){ // un toc de l'usuari desbloqueja l'àudio a l'iPhone
+  A.src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=";
+  A.play().catch(()=>{});
+}
+function playStop(stop){
+  const l=effLang(G.route),src=stop.audio[l]||Object.values(stop.audio)[0];
+  G.ended=null;G.playing={stop:stop.id};A.src=src;A.play().catch(()=>{});renderPlayer();
+}
+function playIntro(){const r=G.route,l=effLang(r);G.ended=null;G.playing={stop:"intro"};A.src=r.presentacio.audio[l];A.play().catch(()=>{});renderIntroBtn()}
+A.addEventListener("ended",()=>{
+  const pl=G.playing;if(!pl)return;
+  G.ended=pl.stop;G.playing=null;renderPlayer();renderIntroBtn();
+});
+A.addEventListener("timeupdate",()=>{const b=document.querySelector(".bar.cur i");if(b&&A.duration)b.style.width=(A.currentTime/A.duration*100)+"%"});
+function togglePlayer(){
+  const s=G.route.parades[G.si];
+  if(G.playing&&G.playing.stop===s.id){if(A.paused){A.play()}else{A.pause()}renderPlayer();return}
+  playStop(s);
+}
+
+/* ============ DISPARADOR AUTOMÀTIC ============ */
+function checkTrigger(){
+  if(G.view!=="stop"&&G.view!=="route")return;
+  if(!G.route||G.mode!=="auto"||!G.pos||!G.started)return;
+  const ps=G.route.parades;
+  for(let i=0;i<ps.length;i++){
+    if(G.done.has(ps[i].id))continue;
+    if(dist(G.pos,ps[i])<=G.radius){
+      G.done.add(ps[i].id);G.si=i;
+      if(G.view==="stop")render();else go("stop");
+      playStop(ps[i]);toast(t("stop")+" "+(i+1)+" · "+tx(ps[i].nom));
+      return;
+    }
+  }
+}
+
+/* ============ NAVEGACIÓ ============ */
+function go(v){G.view=v;render();window.scrollTo(0,0)}
+$("#back").onclick=()=>{
+  if(G.view==="stop")go("route");else if(G.view==="route"||G.view==="rec")go("home");
+};
+const langSel=$("#lang");langSel.innerHTML=Object.entries(LANGS).map(([k,v])=>`<option value="${k}">${v}</option>`).join("");
+langSel.onchange=()=>{G.lang=langSel.value;try{localStorage.setItem("ag-lang",G.lang)}catch(e){}render()};
+
+function toast(m){const e=$("#toast");e.textContent=m;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,4000)}
+
+/* ============ VISTES ============ */
+function routeCard(r){
+  const l=G.lang,has=r.idiomes.includes(l);
+  return `<button class="card" data-act="open" data-id="${r.id}">
+   <div class="ph" style="background:linear-gradient(135deg,${r.color},#3A2E2Ecc)">${tx(r.titol)}</div>
+   <div class="bd"><div class="chips">
+    <span class="chip">${r.durada_min} ${t("min")}</span><span class="chip">${r.distancia_km.toString().replace(".",",")} ${t("km")}</span>
+    <span class="chip v">${r.interior?t("int"):t("ext")}</span>
+    ${has?"":`<span class="chip no">${t("availIn")}: ${r.idiomes.join(", ")}</span>`}
+   </div></div></button>`;
+}
+function vHome(){
+  return `${DATA.mostra?`<div class="msg">${t("sample")}</div>`:""}
+  <div class="hero"><h2>${t("heroT")}</h2><p>${t("tag")}</p><button class="btn" data-act="rec">${t("find")}</button></div>
+  <h3>${t("all")}</h3>${G.routes.map(routeCard).join("")}`;
+}
+const FILT={
+ ca:{qT:"Què us ve de gust?",qZ:"On voleu passejar?",clear:"Esborrar la tria",n1:"1 ruta",nn:"rutes",
+  tema:{centre:"El centre de la ciutat",medieval:"La història medieval",industrial:"El patrimoni industrial",guerra:"La guerra i la memòria",art:"L'art al carrer",barri:"La vida d'un barri"},
+  zona:{centre:"Pel centre",roca:"Per Roca Umbert",ciutat:"Una volta per la ciutat",barri:"Un barri concret"},hint:"Podeu triar una cosa, les dues o cap: les rutes de sota s'ajusten soles."},
+ es:{qT:"¿Qué os apetece?",qZ:"¿Por dónde queréis pasear?",clear:"Borrar la selección",n1:"1 ruta",nn:"rutas",
+  tema:{centre:"El centro de la ciudad",medieval:"La historia medieval",industrial:"El patrimonio industrial",guerra:"La guerra y la memoria",art:"El arte en la calle",barri:"La vida de un barrio"},
+  zona:{centre:"Por el centro",roca:"Por Roca Umbert",ciutat:"Una vuelta por la ciudad",barri:"Un barrio concreto"},hint:"Podéis elegir una cosa, las dos o ninguna: las rutas de abajo se ajustan solas."},
+ en:{qT:"What are you in the mood for?",qZ:"Where do you want to walk?",clear:"Clear selection",n1:"1 route",nn:"routes",
+  tema:{centre:"The city centre",medieval:"Medieval history",industrial:"Industrial heritage",guerra:"War and memory",art:"Street art",barri:"Life in a neighbourhood"},
+  zona:{centre:"In the centre",roca:"Around Roca Umbert",ciutat:"A loop across the city",barri:"One neighbourhood"},hint:"Pick one, both or neither: the routes below adjust by themselves."},
+ fr:{qT:"Qu'avez-vous envie de découvrir ?",qZ:"Où voulez-vous vous promener ?",clear:"Effacer la sélection",n1:"1 parcours",nn:"parcours",
+  tema:{centre:"Le centre-ville",medieval:"L'histoire médiévale",industrial:"Le patrimoine industriel",guerra:"La guerre et la mémoire",art:"L'art dans la rue",barri:"La vie d'un quartier"},
+  zona:{centre:"Dans le centre",roca:"Autour de Roca Umbert",ciutat:"Un tour de la ville",barri:"Un quartier précis"},hint:"Choisissez l'un, les deux ou aucun : les parcours ci-dessous s'ajustent seuls."}
+};
+const fl=()=>FILT[G.lang];
+function matches(r,f){return (!f.tema||r.tema===f.tema)&&(!f.zona||r.zona===f.zona)}
+function chipRow(kind,keys){
+  const F=G.rec,fx=fl();
+  return `<div class="fchips">${keys.map(k=>{
+    const n=G.routes.filter(r=>matches(r,{...F,[kind]:k})).length,on=F[kind]===k;
+    return `<button class="fchip ${on?"on":""} ${n===0?"off":""}" data-act="f${kind}" data-v="${k}" ${n===0&&!on?"disabled":""} aria-pressed="${on}">${fx[kind==="tema"?"tema":"zona"][k]} <b>${n}</b></button>`}).join("")}</div>`;
+}
+function vRec(){
+  const F=G.rec,fx=fl(),list=G.routes.filter(r=>matches(r,F));
+  const TEMES=["centre","medieval","industrial","guerra","art","barri"],ZONES=["centre","roca","ciutat","barri"];
+  return `<h2>${fx.qT}</h2>${chipRow("tema",TEMES)}
+  <h2 style="margin-top:16px">${fx.qZ}</h2>${chipRow("zona",ZONES)}
+  <p class="mut" style="margin-top:10px">${fx.hint}</p>
+  <div class="row" style="justify-content:space-between;margin:16px 0 8px"><h3 style="margin:0">${list.length===1?fx.n1:list.length+" "+fx.nn}</h3>
+   ${F.tema||F.zona?`<button class="btn sm line" data-act="fclear">${fx.clear}</button>`:""}</div>
+  ${list.map(routeCard).join("")}`;
+}
+function vRoute(){
+  const r=G.route,l=effLang(r);
+  return `<div class="ph-route" style="background:linear-gradient(135deg,${r.color},#3A2E2Ecc)">${DATA.mostra?"(foto de la ruta)":""}</div>
+  <h2>${tx(r.titol)}</h2>
+  <div class="chips"><span class="chip">${r.durada_min} ${t("min")}</span><span class="chip">${r.distancia_km.toString().replace(".",",")} ${t("km")}</span><span class="chip v">${r.interior?t("int"):t("ext")}</span><span class="chip">${t("langs")}: ${r.idiomes.join(", ")}</span></div>
+  ${l!==G.lang?`<div class="msg">${t("notIn")} ${LANGS[l]}.</div>`:""}
+  <div class="box"><h3 style="margin-top:0">${t("intro")}</h3><p>${tx2(r.presentacio.text,l)}</p>
+   <div class="row" style="margin-top:8px"><button class="play" id="introBtn" data-act="intro" aria-label="${t("listen")}">▶</button><div style="flex:1"><div class="bar ${G.playing&&G.playing.stop==='intro'?'cur':''}"><i></i></div></div></div></div>
+  <div class="box"><h3 style="margin-top:0">${t("mode")}</h3>
+   <div class="seg"><button data-act="mode" data-v="auto" class="${G.mode==="auto"?"on":""}">${t("auto")}</button><button data-act="mode" data-v="manual" class="${G.mode==="manual"?"on":""}">${t("manual")}</button></div>
+   <p class="mut" style="margin-top:8px">${G.mode==="auto"?t("autoD"):t("manualD")}</p>
+   ${G.mode==="auto"?`<label class="sel">${t("radius")} <select data-act="radius">${[20,25,30].map(v=>`<option ${v===G.radius?"selected":""}>${v}</option>`).join("")}</select> m</label>`:""}
+  </div>
+  <div id="dl" style="margin:12px 0"></div>
+  <button class="btn" data-act="begin">${t("start")}</button>
+  <div id="map"></div>
+  <h3>${t("stops")}</h3>
+  ${r.parades.map((p,i)=>`<button class="parada ${G.done.has(p.id)?"done":""}" data-act="stop" data-i="${i}"><span class="n">${i+1}</span><span class="t">${tx2(p.nom,l)}</span></button>`).join("")}`;
+}
+const tx2=(o,l)=>o?(o[l]||o.ca||Object.values(o)[0]):"";
+function vStop(){
+  const r=G.route,p=r.parades[G.si],l=effLang(r),n=r.parades.length;
+  const foto=p.foto?`<img src="${p.foto}" alt="" loading="lazy">`:(DATA.mostra?`<span class="ph3">foto 3:4</span>`:"");
+  return `<div class="stophead"><button class="thumb" style="background:linear-gradient(135deg,${r.color},#3A2E2Ecc)" data-act="zoom" aria-label="${t("zoom")}">${foto}<span class="zoom">⤢</span></button>
+   <div><p class="mut">${t("stop")} ${G.si+1} / ${n}</p><h2>${tx2(p.nom,l)}</h2></div></div>
+  <div class="nav" id="nav"><div class="arrow"><svg id="arr" viewBox="0 0 24 24"><path d="M12 2 L19 21 L12 17 L5 21 Z" fill="#1B3A72"/></svg></div>
+   <div><div class="dist" id="dist">—</div><div id="dir" class="mut"></div><div id="acc" class="mut"></div></div></div>
+  <div id="navmsg"></div>
+  <div id="player"></div>
+  <details class="txt"><summary>${t("read")}</summary><p>${tx2(p.text,l)}</p></details>
+  <div id="map"></div>
+  <div class="row" style="margin-top:8px">
+   <button class="btn sec sm" style="flex:1" data-act="prev" ${G.si===0?"disabled":""}>← ${t("prev")}</button>
+   <button class="btn sm" style="flex:1" data-act="next" ${G.si===n-1?"disabled":""}>${t("next")} →</button></div>`;
+}
+function renderPlayer(){
+  const el=$("#player");if(!el)return;
+  const s=G.route.parades[G.si],on=G.playing&&G.playing.stop===s.id,playing=on&&!A.paused,ended=G.ended===s.id;
+  el.innerHTML=`<div class="track ${on?"on":""}"><button class="play" data-act="player" aria-label="${playing?t("pause"):(ended?t("again"):t("listen"))}">${playing?"❚❚":(ended?"↻":"▶")}</button>
+   <div class="t">${playing?t("pause"):(ended?t("again"):t("listen"))}<div class="bar cur"><i></i></div></div></div>`;
+}
+function renderIntroBtn(){const b=$("#introBtn");if(b)b.textContent=(G.playing&&G.playing.stop==="intro"&&!A.paused)?"❚❚":"▶"}
+["play","pause"].forEach(e=>A.addEventListener(e,()=>{renderPlayer();renderIntroBtn()}));
+
+function updateNav(){
+  const dEl=$("#dist");
+  if(G.view==="stop"&&dEl){
+    const p=G.route.parades[G.si],nav=$("#nav"),msg=$("#navmsg");let m="";
+    if(G.pos){
+      const d=dist(G.pos,p),b=bearing(G.pos,p),near=d<=Math.max(G.radius,Math.min(G.acc||0,50));
+      nav.classList.toggle("here",near);
+      dEl.textContent=near?t("here"):fmtD(d);
+      $("#dir").textContent=near?"":(G.heading==null?t("toward")+" "+windName(b):t("follow"));
+      $("#acc").textContent=G.acc?t("accur")+" "+Math.round(G.acc)+" m":"";
+      $("#arr").style.transform=`rotate(${(b-(G.heading||0)+360)%360}deg)`;
+      if(G.heading==null&&!near)m=t("noCompass");
+    }else m=G.err||"";
+    if(G.demo)m=t("demoOn");
+    msg.innerHTML=m?`<div class="${G.demo?"demo":"msg"}">${m}</div>`:"";
+  }
+  if(G.map&&G.pos){
+    if(!G.uMark){G.uMark=L.circleMarker([G.pos.lat,G.pos.lon],{radius:8,color:"#fff",weight:3,fillColor:"#d62828",fillOpacity:1}).addTo(G.map)}
+    else G.uMark.setLatLng([G.pos.lat,G.pos.lon]);
+  }
+}
+
+/* ============ MAPA ============ */
+function initMap(){
+  const el=$("#map");if(!el)return;
+  if(G.map){G.map.remove();G.map=null;G.uMark=null}
+  if(typeof L==="undefined"){el.innerHTML='<p class="mut" style="padding:12px">Mapa no disponible sense connexió.</p>';return}
+  const ps=G.route.parades;
+  G.map=L.map(el,{zoomControl:true}).setView([ps[G.si].lat,ps[G.si].lon],16);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(G.map);
+  const pts=[];
+  ps.forEach((p,i)=>{
+    const cur=G.view==="stop"&&i===G.si;
+    L.marker([p.lat,p.lon],{icon:L.divIcon({className:"",html:`<div style="background:${cur?"#E08A5A":"#1B3A72"};color:${cur?"#7a3515":"#fff"};width:30px;height:30px;border-radius:15px;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 1px 4px rgba(0,0,0,.4)">${i+1}</div>`,iconSize:[30,30],iconAnchor:[15,15]})}).addTo(G.map)
+      .on("click",()=>{G.si=i;go("stop")});
+    pts.push([p.lat,p.lon]);
+  });
+  if(G.view==="route"&&pts.length>1)G.map.fitBounds(pts,{padding:[30,30]});
+  if(G.demo)G.map.on("click",e=>setPos(e.latlng.lat,e.latlng.lng,5));
+  if(G.pos)updateNav();
+}
+
+/* ============ RENDER ============ */
+const DATA={rutes:[]};
+function render(){
+  const v=G.view;document.documentElement.lang=G.lang;langSel.value=G.lang;
+  $("#back").hidden=v==="home";
+  $("#title").textContent=v==="home"?t("app"):v==="rec"?t("q"):tx(G.route&&G.route.titol)||t("app");
+  document.title=t("app");
+  $("#main").innerHTML=v==="home"?vHome():v==="rec"?vRec():v==="route"?vRoute():vStop();
+  $("#foot").innerHTML=`<p class="mut">${t("privacy")}</p><p style="margin-top:10px"><label style="font-size:14px"><input type="checkbox" id="demoCk" ${G.demo?"checked":""}> ${t("demo")}</label></p>`;
+  $("#demoCk").onchange=e=>{G.demo=e.target.checked;if(G.demo)stopGeo();else if(G.started)startGeo();render()};
+  if(v==="route")renderDl();
+  if(v==="route"||v==="stop"){initMap();if(v==="stop"){renderPlayer();updateNav()}}
+  if(v!=="route"&&v!=="stop"&&G.map){G.map.remove();G.map=null;G.uMark=null}
+}
+
+/* ============ DESCÀRREGA SENSE CONNEXIÓ ============ */
+const MEDIA_CACHE="ag-media"; // ha de coincidir amb MEDIA de sw.js
+const routeFiles=r=>{const l=effLang(r),f=[r.presentacio.audio[l],r.foto];r.parades.forEach(p=>{f.push(p.audio[l],p.foto)});return[...new Set(f.filter(Boolean))].map(u=>new URL(u,location.href).href)};
+async function renderDl(){
+  const el=$("#dl"),r=G.route;if(!el||!r)return;
+  if(!("caches" in window)){el.innerHTML="";return}
+  try{
+    const c=await caches.open(MEDIA_CACHE),fs=routeFiles(r);let hits=0;for(const u of fs)if(await c.match(u))hits++;
+    if(G.route!==r||!$("#dl"))return;
+    $("#dl").innerHTML=hits===fs.length?`<p class="mut">✓ ${t("dldone")}</p><button class="btn sm line" data-act="dlx">${t("dlx")}</button>`:`<button class="btn sec" data-act="dl">${t("dl")}</button>`;
+  }catch(e){el.innerHTML=""}
+}
+async function downloadRoute(){
+  const r=G.route,c=await caches.open(MEDIA_CACHE),fs=routeFiles(r);
+  try{
+    for(let i=0;i<fs.length;i++){
+      const el=$("#dl");if(G.route!==r||!el)return;
+      el.innerHTML=`<p>${t("dling")} ${i+1}/${fs.length}</p><div class="bar"><i style="width:${i/fs.length*100}%"></i></div>`;
+      if(!(await c.match(fs[i]))){const res=await fetch(fs[i]);if(!res.ok)throw new Error(res.status);await c.put(fs[i],res)}
+    }
+    if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
+  }catch(e){const el=$("#dl");if(el)el.innerHTML=`<div class="msg">${t("dlerr")}</div><button class="btn sec" data-act="dl">${t("dl")}</button>`;return}
+  renderDl();
+}
+async function removeDl(){const c=await caches.open(MEDIA_CACHE);for(const u of routeFiles(G.route))await c.delete(u);renderDl()}
+
+/* ============ FOTO AMPLIADA ============ */
+function openLB(){
+  const p=G.route.parades[G.si];closeLB();
+  const d=document.createElement("div");d.className="lightbox";d.id="lb";
+  d.innerHTML=(p.foto?`<img class="pic" data-act="lbz" src="${p.foto}" alt="">`:`<div class="pic" data-act="lbz" style="display:flex;align-items:flex-end;padding:14px">foto 3:4</div>`)+`<button class="x" data-act="lbx" aria-label="${t("close")}">✕</button>`;
+  document.body.appendChild(d);document.body.style.overflow="hidden";
+}
+function closeLB(){const d=$("#lb");if(d)d.remove();document.body.style.overflow=""}
+addEventListener("keydown",e=>{if(e.key==="Escape")closeLB()});
+
+/* ============ EVENTS ============ */
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-act]");if(!b||b.tagName==="SELECT")return;
+  const a=b.dataset.act;
+  if(a==="open"){G.route=G.routes.find(r=>r.id===b.dataset.id);G.si=0;G.done=new Set();G.started=false;A.pause();G.playing=null;go("route")}
+  else if(a==="rec"){G.rec={tema:"",zona:""};go("rec")}
+  else if(a==="ftema"||a==="fzona"){const k=a.slice(1);G.rec[k]=G.rec[k]===b.dataset.v?"":b.dataset.v;render()}
+  else if(a==="fclear"){G.rec={tema:"",zona:""};render()}
+  else if(a==="mode"){G.mode=b.dataset.v;render()}
+  else if(a==="intro"){if(G.playing&&G.playing.stop==="intro"&&!A.paused){A.pause()}else playIntro()}
+  else if(a==="begin"){G.started=true;unlockAudio();startOri();startGeo();keepAwake();A.pause();G.playing=null;G.si=0;go("stop")}
+  else if(a==="stop"){G.si=+b.dataset.i;if(!G.started){unlockAudio();startOri();startGeo()}go("stop")}
+  else if(a==="player"){togglePlayer()}
+  else if(a==="dl"){downloadRoute()}
+  else if(a==="dlx"){removeDl()}
+  else if(a==="zoom"){openLB()}
+  else if(a==="lbz"){b.classList.toggle("z")}
+  else if(a==="lbx"){closeLB()}
+  else if(a==="prev"){G.si--;A.pause();G.playing=null;go("stop")}
+  else if(a==="next"){G.si++;A.pause();G.playing=null;go("stop")}
+});
+document.addEventListener("change",e=>{if(e.target.dataset.act==="radius")G.radius=+e.target.value});
+
+/* ============ ARRENCADA ============ */
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+fetch("data/rutes.json").then(r=>r.json()).then(d=>{DATA.mostra=d.mostra;G.routes=shuffle(d.rutes);render()}).catch(()=>{$("#main").innerHTML="<p class='msg'>No s'han pogut carregar les rutes.</p>"});
+if("serviceWorker" in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
