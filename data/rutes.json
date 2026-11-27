@@ -21,6 +21,12 @@
    "tema": "art",
    "zona": "roca",
    "color": "#D9794A",
+   "promo": {
+    "ca": "Art a les parets de Roca Umbert",
+    "es": "Arte en las paredes de Roca Umbert",
+    "en": "Art on the walls of Roca Umbert",
+    "fr": "L'art sur les murs de Roca Umbert"
+   },
    "foto": {
     "src": "fotos/muralisme/portada.jpg",
     "w": 1455,
@@ -620,6 +626,12 @@
    "tema": "industrial",
    "zona": "ciutat",
    "color": "#1B3A72",
+   "promo": {
+    "ca": "Una ruta llarga pel segle XIX i XX",
+    "es": "Una ruta larga por los siglos XIX y XX",
+    "en": "A long route through the 19th and 20th centuries",
+    "fr": "Un long parcours à travers les XIXe et XXe siècles"
+   },
    "foto": {
     "src": "fotos/xemeneies/portada.jpg",
     "w": 485,
@@ -1548,6 +1560,12 @@
    "tema": "industrial",
    "zona": "roca",
    "color": "#1B3A72",
+   "promo": {
+    "ca": "Un relat teatralitzat del passat industrial",
+    "es": "Un relato teatralizado del pasado industrial",
+    "en": "A dramatised tale of the industrial past",
+    "fr": "Un récit théâtralisé du passé industriel"
+   },
    "foto": {
     "src": "fotos/sereno/portada.jpg",
     "w": 1455,
@@ -2006,6 +2024,12 @@
    "tema": "guerra",
    "zona": "centre",
    "color": "#1B3A72",
+   "promo": {
+    "ca": "Un clàssic de la ciutat",
+    "es": "Un clásico de la ciudad",
+    "en": "A classic of the city",
+    "fr": "Un classique de la ville"
+   },
    "foto": {
     "src": "fotos/bombardejada/portada.jpg",
     "w": 1600,
@@ -2990,6 +3014,12 @@
    "tema": "medieval",
    "zona": "centre",
    "color": "#A8704F",
+   "promo": {
+    "ca": "Un relat teatralitzat del passat medieval",
+    "es": "Un relato teatralizado del pasado medieval",
+    "en": "A dramatised tale of the medieval past",
+    "fr": "Un récit théâtralisé du passé médiéval"
+   },
    "foto": {
     "src": "fotos/muralla/portada.jpg",
     "w": 1600,
@@ -3688,6 +3718,12 @@
    "tema": "medieval",
    "zona": "centre",
    "color": "#A8704F",
+   "promo": {
+    "ca": "Pels que volen aprofundir",
+    "es": "Para quienes quieren profundizar",
+    "en": "For those who want to dig deeper",
+    "fr": "Pour ceux qui veulent approfondir"
+   },
    "foto": null,
    "presentacio": null,
    "parades": [
@@ -3878,6 +3914,12 @@
    "tema": "centre",
    "zona": "centre",
    "color": "#D9794A",
+   "promo": {
+    "ca": "Un clàssic de la ciutat",
+    "es": "Un clásico de la ciudad",
+    "en": "A classic of the city",
+    "fr": "Un classique de la ville"
+   },
    "foto": {
     "src": "fotos/centre/portada.jpg",
     "w": 1600,
@@ -5310,6 +5352,12 @@
    "tema": "medieval",
    "zona": "centre",
    "color": "#A8704F",
+   "promo": {
+    "ca": "Transcripció sonora dels plafons",
+    "es": "Transcripción sonora de los paneles",
+    "en": "Audio transcription of the wall panels",
+    "fr": "Transcription sonore des panneaux"
+   },
    "foto": null,
    "presentacio": null,
    "parades": [
@@ -5526,6 +5574,12 @@
    "tema": "industrial",
    "zona": "roca",
    "color": "#1B3A72",
+   "promo": {
+    "ca": "Pels que volen aprofundir",
+    "es": "Para quienes quieren profundizar",
+    "en": "For those who want to dig deeper",
+    "fr": "Pour ceux qui veulent approfondir"
+   },
    "foto": {
     "src": "fotos/termica/portada.jpg",
     "w": 1600,
