@@ -32,6 +32,7 @@ h2{font-size:22px;line-height:1.2;margin:4px 0 10px}
 h3{font-size:17px;margin:18px 0 8px}
 p{margin:6px 0}
 .mut{color:var(--gris);font-size:14px}
+.credit{font-size:13px;margin:-4px 0 10px}.credit a{color:inherit}
 .btn{display:block;width:100%;padding:14px 16px;border-radius:12px;font-weight:700;text-align:center;background:var(--maco);color:#fff;min-height:48px}
 .btn:active{background:var(--maco-f)}
 .btn.sec{background:var(--paper);color:var(--maco-f);border:2px solid var(--maco)}
@@ -324,6 +325,9 @@ const ICO={"muralisme": "<rect x=\"6\" y=\"12\" width=\"52\" height=\"38\" rx=\"
 const ico=id=>ICO[id]?`<svg class="ico" viewBox="0 0 64 64" aria-hidden="true">${ICO[id]}</svg>`:"";
 const fAlt=(f,p)=>{const l=effLang(G.route);return (f&&f.alt&&(f.alt[l]||f.alt.ca))||tx2(p.nom,l)};
 const tx2=(o,l)=>o?(o[l]||o.ca||Object.values(o)[0]):"";
+const FOTO={ca:"Foto",es:"Foto",en:"Photo",fr:"Photo"};
+const credits=(fs,l)=>{const c=fs.map((x,k)=>x.credit?`${FOTO[l]||FOTO.ca}${fs.length>1?" "+(k+1):""}: <a href="${x.credit.url}" target="_blank" rel="noopener">${x.credit.autor} (${x.credit.font})</a>, <a href="${x.credit.llic_url}" target="_blank" rel="noopener">${x.credit.llic}</a>`:"").filter(Boolean);return c.length?`<p class="mut credit">${c.join(" · ")}</p>`:""};
+const lbCt=(fs,i)=>{const c=fs[i].credit,l=effLang(G.route);return [fs.length>1?`${i+1} / ${fs.length}`:"",c?`${FOTO[l]||FOTO.ca}: ${c.autor} (${c.font}), ${c.llic}`:""].filter(Boolean).join(" · ")};
 function vStop(){
   const r=G.route,p=r.parades[G.si],l=effLang(r),n=r.parades.length;
   const fs=p.fotos||(p.foto?[p.foto]:[]),f=fs[0],land=f&&f.w/f.h>=1.1,tit=`<p class="mut">${t("stop")} ${G.si+1} / ${n}</p><h2>${tx2(p.nom,l)}</h2>`;
@@ -332,7 +336,7 @@ function vStop(){
     :land?`<div class="stoptitle">${tit}</div><button class="banner" data-act="zoom" style="aspect-ratio:${f.w}/${f.h}" aria-label="${t("zoom")}">${img}<span class="zoom${fs.length>1?" n":''}">⤢${fs.length>1?" "+fs.length:""}</span></button>`
     :`<div class="stophead"><button class="thumb" data-act="zoom" style="aspect-ratio:${f.w}/${f.h}" aria-label="${t("zoom")}">${img}<span class="zoom${fs.length>1?" n":''}">⤢${fs.length>1?" "+fs.length:""}</span></button><div>${tit}</div></div>`;
   const strip=fs.length>1?`<div class="strip">${fs.map((x,k)=>k?`<button data-act="zoom" data-i="${k}" aria-label="${t("zoom")} ${k+1}"><img src="${x.src}" alt="${fAlt(x,p)}" loading="lazy"></button>`:"").join("")}</div>`:"";
-  return `${head}${strip}
+  return `${head}${strip}${credits(fs,l)}
   <div class="nav" id="nav"><div class="arrow"><svg id="arr" viewBox="0 0 24 24"><path d="M12 2 L19 21 L12 17 L5 21 Z" fill="#1B3A72"/></svg></div>
    <div><div class="dist" id="dist">—</div><div id="dir" class="mut"></div><div id="acc" class="mut"></div></div></div>
   <div id="navmsg"></div>
@@ -406,7 +410,7 @@ function render(){
   $("#title").textContent=v==="home"?t("app"):v==="legal"?(LEG[G.lang]||LEG.ca).t:v==="acc"?(ACC[G.lang]||ACC.ca).t:v==="rec"?t("q"):tx(G.route&&G.route.titol)||t("app");
   document.title=t("app");
   $("#main").innerHTML=v==="home"?vHome():v==="legal"?vLegal():v==="acc"?vAcc():v==="rec"?vRec():v==="route"?vRoute():vStop();
-  $("#foot").innerHTML=`<p class="mut">${t("privacy")}</p><div style="margin-top:16px;display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap"><img src="img/logo-ajuntament-granollers.png" alt="Ajuntament de Granollers" width="118" height="50"><img src="img/logo-turisme-granollers.png" alt="Turisme Granollers" width="120" height="40"></div>${v==="legal"||v==="acc"?"":`<p style="margin-top:8px"><button data-act="legal">${(LEG[G.lang]||LEG.ca).link}</button> · <button data-act="acc">${(ACC[G.lang]||ACC.ca).link}</button></p>`}${(G.demo||/[?&]prova/.test(location.search))?`<p style="margin-top:10px"><label style="font-size:14px"><input type="checkbox" id="demoCk" ${G.demo?"checked":""}> ${t("demo")}</label></p>`:""}`;
+  $("#foot").innerHTML=`<p class="mut">${t("privacy")}</p><div style="margin-top:16px;display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap"><img src="img/logo-ajuntament-granollers.png" alt="Ajuntament de Granollers" width="118" height="50"></div>${v==="legal"||v==="acc"?"":`<p style="margin-top:8px"><button data-act="legal">${(LEG[G.lang]||LEG.ca).link}</button> · <button data-act="acc">${(ACC[G.lang]||ACC.ca).link}</button></p>`}${(G.demo||/[?&]prova/.test(location.search))?`<p style="margin-top:10px"><label style="font-size:14px"><input type="checkbox" id="demoCk" ${G.demo?"checked":""}> ${t("demo")}</label></p>`:""}`;
   const dck=$("#demoCk");if(dck)dck.onchange=e=>{G.demo=e.target.checked;if(G.demo)stopGeo();else if(G.started)startGeo();render()};
   if(v==="route")renderDl();
   if(v==="route"||v==="stop"){initMap();if(v==="stop"){renderPlayer();updateNav()}}
@@ -444,7 +448,7 @@ function openLB(k){
   const p=G.route.parades[G.si],fs=p.fotos||(p.foto?[p.foto]:[]);if(!fs.length)return;closeLB();G.lbOpener=document.activeElement;
   G.lbi=Math.min(Math.max(k||0,0),fs.length-1);
   const d=document.createElement("div");d.className="lightbox";d.id="lb";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label",tx2(p.nom,effLang(G.route)));
-  d.innerHTML=`<img class="pic" data-act="lbz" tabindex="0" role="button" src="${fs[G.lbi].src}" alt="${fAlt(fs[G.lbi],p)} (${G.lbi+1}/${fs.length})" aria-label="${t("zoom")}"><button class="x" data-act="lbx" aria-label="${t("close")}">✕</button>`+(fs.length>1?`<button class="nv l" data-act="lbp" aria-label="${t("prev")}">‹</button><button class="nv r" data-act="lbn" aria-label="${t("next")}">›</button><div class="ct" aria-live="polite">${G.lbi+1} / ${fs.length}</div>`:"");
+  d.innerHTML=`<img class="pic" data-act="lbz" tabindex="0" role="button" src="${fs[G.lbi].src}" alt="${fAlt(fs[G.lbi],p)} (${G.lbi+1}/${fs.length})" aria-label="${t("zoom")}"><button class="x" data-act="lbx" aria-label="${t("close")}">✕</button>`+(fs.length>1?`<button class="nv l" data-act="lbp" aria-label="${t("prev")}">‹</button><button class="nv r" data-act="lbn" aria-label="${t("next")}">›</button>`:"")+`<div class="ct" aria-live="polite">${lbCt(fs,G.lbi)}</div>`;
   let x0=null;
   d.addEventListener("touchstart",e=>{x0=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
   d.addEventListener("touchend",e=>{if(x0===null||fs.length<2||d.querySelector(".pic.z"))return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>60)stepLB(dx<0?1:-1)});
@@ -454,7 +458,7 @@ function openLB(k){
 function stepLB(d){
   const p=G.route.parades[G.si],fs=p.fotos||(p.foto?[p.foto]:[]),lb=$("#lb");if(!lb)return;
   G.lbi=(G.lbi+d+fs.length)%fs.length;
-  const im=lb.querySelector(".pic");im.classList.remove("z");im.src=fs[G.lbi].src;im.alt=`${fAlt(fs[G.lbi],p)} (${G.lbi+1}/${fs.length})`;lb.querySelector(".ct").textContent=`${G.lbi+1} / ${fs.length}`;
+  const im=lb.querySelector(".pic");im.classList.remove("z");im.src=fs[G.lbi].src;im.alt=`${fAlt(fs[G.lbi],p)} (${G.lbi+1}/${fs.length})`;lb.querySelector(".ct").textContent=lbCt(fs,G.lbi);
 }
 function closeLB(){const d=$("#lb");if(d){d.remove();const o=G.lbOpener;G.lbOpener=null;if(o&&document.contains(o)&&o.focus)o.focus()}document.body.style.overflow=""}
 addEventListener("keydown",e=>{const lb=$("#lb");if(lb&&e.key==="Tab"){const f=[...lb.querySelectorAll("button,[tabindex=\"0\"]")];if(f.length){const a=f.indexOf(document.activeElement);if(e.shiftKey&&a<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&a===f.length-1){e.preventDefault();f[0].focus()}}}
