@@ -37,10 +37,10 @@
     {
      "id": "muralisme-1",
      "nom": {
-      "ca": "Mural Esperança",
-      "es": "Mural Esperanza, de J. F. Margalef i Rice (2020)",
-      "en": "Hope Mural, J. F. Margalef i Rice (2020)",
-      "fr": "Espoir Murale, de J. F. Margalef i Rice (2020)"
+      "ca": "Esperança, de J. F. Margalef i Rice",
+      "es": "Esperanza, de J. F. Margalef i Rice",
+      "en": "Hope, by J. F. Margalef i Rice",
+      "fr": "Espoir, de J. F. Margalef i Rice"
      },
      "lat": 41.601801,
      "lon": 2.284066,
@@ -84,10 +84,10 @@
     {
      "id": "muralisme-2",
      "nom": {
-      "ca": "Mural Scientia",
-      "es": "Mural Scientia, de J. Oliveras (2021)",
-      "en": "Scientia  Mural , by J. Oliveras (2021)",
-      "fr": "Scientia Murale, de J. Oliveras (2021)"
+      "ca": "Scientia, de Jofre Oliveras",
+      "es": "Scientia, de Jofre Oliveras",
+      "en": "Scientia, by Jofre Oliveras",
+      "fr": "Scientia, de Jofre Oliveras"
      },
      "lat": 41.602139,
      "lon": 2.28476,
@@ -131,10 +131,10 @@
     {
      "id": "muralisme-3",
      "nom": {
-      "ca": "Mural Blancs i Blaus",
-      "es": "“BLANCOS Y AZULES” DE PAU FARELL Y ARNAU BELLAVISTA (2013 y rehecho en 2020)",
-      "en": "“BLANCS I BLAUS”, MURAL ON THE FACADE OF THE BUILDING BY PAU FARELL AND ARNAU BELLAVISTA (2013 redone in 2020)",
-      "fr": "« BLANCS ET BLEUS », PEINTURE MURALE SUR LA FAÇADE DU BÂTIMENT, DE PAU FARELL ET ARNAU BELLAVISTA (2013 et refait en 2020)"
+      "ca": "Blancs i Blaus, de Pau Farell i Arnau Bellavista",
+      "es": "Blancos y Azules, de Pau Farell y Arnau Bellavista",
+      "en": "Blancs i Blaus, by Pau Farell and Arnau Bellavista",
+      "fr": "Blancs et Bleus, de Pau Farell et Arnau Bellavista"
      },
      "lat": 41.602301,
      "lon": 2.284556,
@@ -178,10 +178,10 @@
     {
      "id": "muralisme-4",
      "nom": {
-      "ca": "Mural Aryz, San i Zoer",
-      "es": "SIN TÍTULO, ZOER, SAN Y ARYZ (2016)",
-      "en": "UNTITLED, ARYZ, SAN AND ZOER (2016)",
-      "fr": "SANS TITRE, ARYZ, SAN ET ZOER (2016)"
+      "ca": "Sense títol, d’Aryz, San i Zoer",
+      "es": "Sin título, de Aryz, San y Zoer",
+      "en": "Untitled, by Aryz, San and Zoer",
+      "fr": "Sans titre, d’Aryz, San et Zoer"
      },
      "lat": 41.602483,
      "lon": 2.284711,
@@ -225,10 +225,10 @@
     {
      "id": "muralisme-5",
      "nom": {
-      "ca": "Mural Les Moires",
-      "es": "LAS MOIRES, LAS TEJIDORAS DEL HILO DE LA VIDA, DE ERMISENDA SOY (2014)",
-      "en": "'THE MOIRAI', WEAVERS OF THE THREAD OF LIFE, BY ERMISENDA SOY (2014)",
-      "fr": "LES MOIRES, LES FILEUSES DU FIL DE LA VIE, D’ERMISENDA SOY (2014)"
+      "ca": "Les Moires, d’Ermisenda Soy",
+      "es": "Las Moiras, de Ermisenda Soy",
+      "en": "The Moirai, by Ermisenda Soy",
+      "fr": "Les Moires, d’Ermisenda Soy"
      },
      "lat": 41.602285,
      "lon": 2.283799,
@@ -272,10 +272,10 @@
     {
      "id": "muralisme-6",
      "nom": {
-      "ca": "Mural 510 famílies",
-      "es": "510 familias, de Darío Cobacho (2019)",
-      "en": "510 famílies, de Darío Cobacho (2019)",
-      "fr": "510 famílies, de Darío Cobacho (2019)"
+      "ca": "510 famílies, de Darío Cobacho",
+      "es": "510 familias, de Darío Cobacho",
+      "en": "510 Families, by Darío Cobacho",
+      "fr": "510 familles, de Darío Cobacho"
      },
      "lat": 41.602199,
      "lon": 2.283828,
@@ -319,10 +319,10 @@
     {
      "id": "muralisme-7",
      "nom": {
-      "ca": "Mural Anna Taratiel",
-      "es": "SIN TÍTULO, DE ANNA TARATIEL “OVNI” (2018)",
-      "en": "UNTITLED, BY ANNA TARATIEL “OVNI” (2018)",
-      "fr": "SANS TITRE, D’ANNA TARATIEL « OVNI » (2018)"
+      "ca": "Sense títol, d’Anna Taratiel (Ovni)",
+      "es": "Sin título, de Anna Taratiel (Ovni)",
+      "en": "Untitled, by Anna Taratiel (Ovni)",
+      "fr": "Sans titre, d’Anna Taratiel (Ovni)"
      },
      "lat": 41.60212,
      "lon": 2.283751,
@@ -338,10 +338,10 @@
       }
      },
      "text": {
-      "ca": "Ubicat a la plaça del cotó, el centre neuràlgic de Roca Umbert, aquesta obra d’Anna Taratiel (Ovni) es va realitzar l’any 2018 durant la 7a edició de la Mostra d’Art Urbà (MAU).\n\nAnna Taratiel Ovni (1982) és una artista nascuda i formada a Terrassa. Va continuar els seus estudis a la Llotja de Barcelona. La seva obra destaca per evocar paisatges interns i reflexions sobre el món que ens envolta. Utilitza formes geomètriques per transmetre emocions i impactar al públic. Malgrat l'evolució cap a un estil més senzill i minimalista, la seva obra manté una coherència profunda. El seu llenguatge artístic es basa en el color, la geometria i una composició “constructiva”. El seu treball ha estat exposat a diversos països i ha estat reconegut en nombroses publicacions artístiques.",
-      "es": "Ubicado en la plaza del algodón, el centro neurálgico de Roca Umbert, esta obra de Anna Taratiel (Ovni) se realizó en 2018 durante la 7ª edición de la Muestra de Arte Urbano (MAU).\n\nAnna Taratiel Ovni (1982) es una artista nacida y formada en Terrassa. Continuó sus estudios en la Lotja de Barcelona. Su obra destaca por evocar paisajes internos y reflexiones sobre el mundo que nos rodea. Utiliza formas geométricas para transmitir emociones e impactar en el público. Pese a la evolución hacia un estilo más sencillo y minimalista, su obra mantiene una profunda coherencia. Su lenguaje artístico se basa en el color, la geometría y una composición “constructiva”. Su trabajo ha estado expuesto en varios países y ha sido reconocido en numerosas publicaciones artísticas.",
-      "fr": "Située sur la Plaça del Cotó (Place du coton), centre névralgique de Roca Umbert, cette œuvre d'Anna Taratiel (Ovni) a été réalisée en 2018 lors de la 7e édition de la Mostra d'Art Urbà (MAU).\n\nAnna Taratiel Ovni (1982) est une artiste née et formée à Terrassa. Elle a poursuivi ses études à la Llotja de Barcelone. Son travail se distingue par l'évocation de paysages intérieurs et de réflexions sur le monde qui nous entoure. Elle utilise des formes géométriques pour transmettre des émotions et avoir un impact sur le public. Malgré l'évolution vers un style plus simple et plus minimaliste, son œuvre conserve une profonde cohérence. Son langage artistique est basé sur la couleur, la géométrie et une composition « constructive ». Son travail a été exposé dans plusieurs pays et a été reconnu dans de nombreuses publications artistiques.",
-      "en": "Located in the Plaça del cotó or ‘cotton square’, the nerve centre of the Roca Umbert, this work by Anna Taratiel (OVNI) was created in 2018, during the seventh edition of the Mostra d’Art Urbà (MAU) exhibition.\n\nArtist Anna Taratiel (1982) was born and went to school in Terrassa, continuing her studies at La Llotja in Barcelona. Her work stands out for its evocation of inner landscapes and reflections on the world around us. She uses geometric shapes to transmit emotion, and capture public attention. Despite evolving towards a simpler, more minimalist style, her work retains a profound coherence. Her artistic language is based on colour, geometry and “constructive” composition. Exhibited in a number of countries, her work has been recognised in numerous art publications."
+      "ca": "Ubicat a la plaça del Cotó, el centre neuràlgic de Roca Umbert, aquesta obra d’Anna Taratiel (Ovni) es va realitzar l’any 2018 durant la 7a edició de la Mostra d’Art Urbà (MAU).\n\nAnna Taratiel Ovni (1982) és una artista nascuda i formada a Terrassa. Va continuar els seus estudis a la Llotja de Barcelona. La seva obra destaca per evocar paisatges interns i reflexions sobre el món que ens envolta. Utilitza formes geomètriques per transmetre emocions i impactar al públic. Malgrat l'evolució cap a un estil més senzill i minimalista, la seva obra manté una coherència profunda. El seu llenguatge artístic es basa en el color, la geometria i una composició “constructiva”. El seu treball ha estat exposat a diversos països i ha estat reconegut en nombroses publicacions artístiques.",
+      "es": "Ubicado en la plaza del Algodón, el centro neurálgico de Roca Umbert, esta obra de Anna Taratiel (Ovni) se realizó en 2018 durante la 7ª edición de la Muestra de Arte Urbano (MAU).\n\nAnna Taratiel Ovni (1982) es una artista nacida y formada en Terrassa. Continuó sus estudios en la Lotja de Barcelona. Su obra destaca por evocar paisajes internos y reflexiones sobre el mundo que nos rodea. Utiliza formas geométricas para transmitir emociones e impactar en el público. Pese a la evolución hacia un estilo más sencillo y minimalista, su obra mantiene una profunda coherencia. Su lenguaje artístico se basa en el color, la geometría y una composición “constructiva”. Su trabajo ha estado expuesto en varios países y ha sido reconocido en numerosas publicaciones artísticas.",
+      "fr": "Située sur la Plaça del Cotó (place du Coton), centre névralgique de Roca Umbert, cette œuvre d'Anna Taratiel (Ovni) a été réalisée en 2018 lors de la 7e édition de la Mostra d'Art Urbà (MAU).\n\nAnna Taratiel Ovni (1982) est une artiste née et formée à Terrassa. Elle a poursuivi ses études à la Llotja de Barcelone. Son travail se distingue par l'évocation de paysages intérieurs et de réflexions sur le monde qui nous entoure. Elle utilise des formes géométriques pour transmettre des émotions et avoir un impact sur le public. Malgré l'évolution vers un style plus simple et plus minimaliste, son œuvre conserve une profonde cohérence. Son langage artistique est basé sur la couleur, la géométrie et une composition « constructive ». Son travail a été exposé dans plusieurs pays et a été reconnu dans de nombreuses publications artistiques.",
+      "en": "Located in the Plaça del Cotó or ‘Cotton Square’, the nerve centre of the Roca Umbert, this work by Anna Taratiel (OVNI) was created in 2018, during the seventh edition of the Mostra d’Art Urbà (MAU) exhibition.\n\nArtist Anna Taratiel (1982) was born and went to school in Terrassa, continuing her studies at La Llotja in Barcelona. Her work stands out for its evocation of inner landscapes and reflections on the world around us. She uses geometric shapes to transmit emotion, and capture public attention. Despite evolving towards a simpler, more minimalist style, her work retains a profound coherence. Her artistic language is based on colour, geometry and “constructive” composition. Exhibited in a number of countries, her work has been recognised in numerous art publications."
      },
      "audio": {
       "ca": "audio/muralisme/ca/07.mp3",
@@ -366,10 +366,10 @@
     {
      "id": "muralisme-8",
      "nom": {
-      "ca": "Mural Gran ull és",
-      "es": "Gran ojo es, de Toni Cumella i Joan Fontcuberta (2024)",
-      "en": "Big eye it is, by Toni Cumella and Joan Fontcuberta (2024)",
-      "fr": "Le grand œil est, by Toni Cumella and Joan Fontcuberta (2024)"
+      "ca": "Gran ull és, de Toni Cumella i Joan Fontcuberta",
+      "es": "Gran ojo es, de Toni Cumella y Joan Fontcuberta",
+      "en": "Big Eye It Is, by Toni Cumella and Joan Fontcuberta",
+      "fr": "Le grand œil est, de Toni Cumella et Joan Fontcuberta"
      },
      "lat": 41.60211,
      "lon": 2.283903,
@@ -411,12 +411,65 @@
      ]
     },
     {
+     "id": "muralisme-13",
+     "nom": {
+      "ca": "Art for Walls in Public Spaces, d’Anna Lucia",
+      "es": "Art for Walls in Public Spaces, de Anna Lucia",
+      "en": "Art for Walls in Public Spaces, by Anna Lucia",
+      "fr": "Art for Walls in Public Spaces, d’Anna Lucia"
+     },
+     "lat": 41.60183454287205,
+     "lon": 2.283496240766505,
+     "foto": {
+      "src": "fotos/muralisme/13.jpg",
+      "w": 1600,
+      "h": 1200,
+      "alt": {
+       "ca": "Mural de franges verticals estretes de molts colors a la façana d'una nau, amb el rètol vermell «Sala Nau B1».",
+       "es": "Mural de franjas verticales estrechas de muchos colores en la fachada de una nave, con el rótulo rojo «Sala Nau B1».",
+       "en": "Mural of narrow multicoloured vertical stripes on the facade of a building, with the red sign “Sala Nau B1”.",
+       "fr": "Peinture murale de fines bandes verticales multicolores sur la façade d'un bâtiment, avec le panneau rouge « Sala Nau B1 »."
+      }
+     },
+     "text": {
+      "ca": "A l’entrada de la Nau B1 hi ha un mural fet de franges verticals de colors. Està basat en una obra generativa de l’artista Anna Lucia, «Art for Walls in Public Spaces» (Art mural per a espais públics), i es va pintar entre molta gent el dissabte 1 de febrer de 2025, en una jornada organitzada per The Generative Art Museum, una associació amb seu a Granollers.\n\nL’art generatiu es crea amb un algorisme que va produint variacions úniques d’una mateixa idea. Anna Lucia es va inspirar en l’àlbum «Music for Airports» de Brian Eno, que volia una música ambiental «tan ignorable com interessant» i la construïa superposant bucles de cinta de durades diferents, de manera que el resultat no sonava mai igual. L’artista aplica aquesta manera de fer a la imatge: composicions que canvien i que funcionen soles o com a part d’un sistema més gran.\n\nSovint associem l’art generatiu a pantalles, codi i mercats digitals. Aquest mural el porta al carrer i planteja com els espais públics poden acollir l’art contemporani. I, a diferència dels murals pintats per un artista o un equip, aquest es va pensar perquè el pintés el públic.",
+      "es": "En la entrada de la Nave B1 hay un mural hecho de franjas verticales de colores. Está basado en una obra generativa de la artista Anna Lucia, «Art for Walls in Public Spaces» (Arte mural para espacios públicos), y se pintó entre mucha gente el sábado 1 de febrero de 2025, en una jornada organizada por The Generative Art Museum, una asociación con sede en Granollers.\n\nEl arte generativo se crea con un algoritmo que va produciendo variaciones únicas de una misma idea. Anna Lucia se inspiró en el álbum «Music for Airports» de Brian Eno, que buscaba una música ambiental «tan ignorable como interesante» y la construía superponiendo bucles de cinta de distinta duración, de modo que el resultado nunca sonaba igual. La artista aplica esta manera de hacer a la imagen: composiciones que cambian y que funcionan solas o como parte de un sistema mayor.\n\nA menudo asociamos el arte generativo a pantallas, código y mercados digitales. Este mural lo lleva a la calle y plantea cómo los espacios públicos pueden acoger el arte contemporáneo. Y, a diferencia de los murales pintados por un artista o un equipo, este se pensó para que lo pintara el público.",
+      "en": "At the entrance to Nau B1 (Building B1) there is a mural made of coloured vertical stripes. It is based on a generative work by the artist Anna Lucia, “Art for Walls in Public Spaces”, and it was painted by many people together on Saturday 1 February 2025, at an event organised by The Generative Art Museum, an association based in Granollers.\n\nGenerative art is created with an algorithm that produces unique variations of the same idea. Anna Lucia was inspired by Brian Eno’s album “Music for Airports”. Eno wanted ambient music to be “as ignorable as it is interesting” and built it by layering tape loops of different lengths, so that the result never sounded the same twice. The artist applies this approach to images: changing compositions that work on their own or as part of a larger system.\n\nWe often associate generative art with screens, code and digital markets. This mural takes it to the street and asks how public spaces can host contemporary art. And, unlike murals painted by one artist or a team, this one was designed to be painted by the public.",
+      "fr": "À l’entrée de la Nau B1 (bâtiment B1) se trouve une peinture murale faite de bandes verticales de couleurs. Elle s’inspire d’une œuvre générative de l’artiste Anna Lucia, « Art for Walls in Public Spaces » (Art mural pour les espaces publics), et a été peinte par de nombreuses personnes le samedi 1er février 2025, lors d’une journée organisée par The Generative Art Museum, une association basée à Granollers.\n\nL’art génératif est créé par un algorithme qui produit des variations uniques d’une même idée. Anna Lucia s’est inspirée de l’album « Music for Airports » de Brian Eno, qui voulait une musique d’ambiance « aussi ignorable qu’intéressante » et la construisait en superposant des boucles de bande de durées différentes, si bien que le résultat ne sonnait jamais deux fois de la même façon. L’artiste applique cette démarche à l’image : des compositions qui changent et qui fonctionnent seules ou comme éléments d’un système plus vaste.\n\nOn associe souvent l’art génératif aux écrans, au code et aux marchés numériques. Cette peinture murale le fait descendre dans la rue et interroge la manière dont les espaces publics peuvent accueillir l’art contemporain. Et, contrairement aux peintures murales réalisées par un artiste ou une équipe, celle-ci a été conçue pour être peinte par le public."
+     },
+     "audio": {
+      "ca": "audio/muralisme/ca/13.mp3",
+      "es": "audio/muralisme/es/13.mp3",
+      "en": "audio/muralisme/en/13.mp3",
+      "fr": "audio/muralisme/fr/13.mp3"
+     },
+     "credit_veu": {
+      "ca": "Veu sintètica: Projecte AINA (Matxa)",
+      "es": "Voz sintética: Piper, voz entrenada con el corpus SHarvard (CC BY 3.0)",
+      "en": "Synthetic voice: Piper, voice “Cori” (LibriVox, public domain)",
+      "fr": "Voix de synthèse : Piper, voix entraînée sur le corpus SIWIS (CC BY 4.0)"
+     },
+     "fotos": [
+      {
+       "src": "fotos/muralisme/13.jpg",
+       "w": 1600,
+       "h": 1200,
+       "alt": {
+        "ca": "Mural de franges verticals estretes de molts colors a la façana d'una nau, amb el rètol vermell «Sala Nau B1».",
+        "es": "Mural de franjas verticales estrechas de muchos colores en la fachada de una nave, con el rótulo rojo «Sala Nau B1».",
+        "en": "Mural of narrow multicoloured vertical stripes on the facade of a building, with the red sign “Sala Nau B1”.",
+        "fr": "Peinture murale de fines bandes verticales multicolores sur la façade d'un bâtiment, avec le panneau rouge « Sala Nau B1 »."
+       }
+      }
+     ]
+    },
+    {
      "id": "muralisme-9",
      "nom": {
-      "ca": "Mural en Homenatge a Ferrer i Guàrdia",
-      "es": "MURAL EN HOMENAJE A FERRER I GUARDIA, DE ROC BLACKBLOCK (2016)",
-      "en": "MURAL IN TRIBUTE TO FERRER I GUÀRDIA, by ROC BLACKBLOCK (2016)",
-      "fr": "PEINTURE MURALE EN HOMMAGE À FERRER I GUÀRDIA, de ROC BLACKBLOCK (2016)"
+      "ca": "Homenatge a Ferrer i Guàrdia, de Roc Blackblock",
+      "es": "Homenaje a Ferrer i Guàrdia, de Roc Blackblock",
+      "en": "Tribute to Ferrer i Guàrdia, by Roc Blackblock",
+      "fr": "Hommage à Ferrer i Guàrdia, de Roc Blackblock"
      },
      "lat": 41.60202,
      "lon": 2.283372,
@@ -460,10 +513,10 @@
     {
      "id": "muralisme-10",
      "nom": {
-      "ca": "Mural de Mina Hamada",
-      "es": "MURAL DE MINA HAMADA (2019)",
-      "en": "UNTITLED BY MINA HAMADA (2019)",
-      "fr": "PEINTURE MURALE DE MINA HAMADA (2019)"
+      "ca": "Sense títol, de Mina Hamada",
+      "es": "Sin título, de Mina Hamada",
+      "en": "Untitled, by Mina Hamada",
+      "fr": "Sans titre, de Mina Hamada"
      },
      "lat": 41.602156,
      "lon": 2.282935,
@@ -507,10 +560,10 @@
     {
      "id": "muralisme-11",
      "nom": {
-      "ca": "Mural Tindràs pà per tota la vida i les Rajoleres",
-      "es": "TENDRÁS PAN PARA TODA LA VIDA Y LAS RAJOLERAS, DOS MURALES DE MOHAMED EL GHACHAM E IVAN FLORO (2018)",
-      "en": "‘YOU’LL ALWAYS HAVE BREAD ON THE TABLE’ AND ‘THE TILERS’, TWO MURALS BY MOHAMED L'GHACHAM AND IVAN FLORO (2018)",
-      "fr": "TU AURAS DU PAIN POUR LA VIE ET LES CARREAUX, DEUX PEINTURES MURALES DE MOHAMED EL GHACHAM ET IVAN FLORO (2018)"
+      "ca": "Tindràs pa per tota la vida i Les rajoleres, de Mohamed L’Ghacham i Ivan Floro",
+      "es": "Tendrás pan para toda la vida y Las rajoleras, de Mohamed L’Ghacham e Ivan Floro",
+      "en": "You’ll Always Have Bread on the Table and The Tilers, by Mohamed L’Ghacham and Ivan Floro",
+      "fr": "Tu auras du pain toute ta vie et Les carreleuses, de Mohamed L’Ghacham et Ivan Floro"
      },
      "lat": 41.601829,
      "lon": 2.282911,
@@ -554,10 +607,10 @@
     {
      "id": "muralisme-12",
      "nom": {
-      "ca": "Mural Tint",
-      "es": "TINT, DE BERNI PUIG (2023)",
-      "en": "UNTITLED BY BENI PUIG (2023)",
-      "fr": "SENSE TITRE, DE BERNI PUIG (1990)"
+      "ca": "Tint, de Berni Puig",
+      "es": "Tint, de Berni Puig",
+      "en": "Tint, by Berni Puig",
+      "fr": "Tint, de Berni Puig"
      },
      "lat": 41.602017,
      "lon": 2.282862,
@@ -600,10 +653,10 @@
     }
    ],
    "mb": {
-    "ca": 6.4,
-    "es": 6.6,
-    "en": 5.9,
-    "fr": 6.6
+    "ca": 6.8,
+    "es": 7.0,
+    "en": 6.3,
+    "fr": 7.0
    }
   },
   {
@@ -1642,9 +1695,9 @@
       }
      },
      "text": {
-      "ca": "Som al carrer de la filatura, un lloc que té molta història. La fàbrica la va començar el senyor Josep Umbert i, quan va morir, la va continuar la seva germana, la Maria. Eren fills de Sant Feliu de Codines,  els seus pares eren pagesos i paraires, que van poder estalviar per enviar els fills a estudiar a Barcelona. Van començar amb una petita fàbrica a Sant Feliu de Codines mateix i més endavant la van traslladar aquí. És normal, Granollers està molt ben comunicat.\n\nQuan el  senyor Umbert va comprar aquest terreny, tot això eren camps! La gent feia de pagès per poder menjar, i pocs s’embrancaven a fer coses tan grosses com muntar una fàbrica.\n\nEl senyor Umbert era un home visionari i va veure l'oportunitat de fer créixer el negoci, però com una formigueta: anar fent a poc a poc.\n\nÉs així que d’un petit taller va passar a ser una petita fàbrica de teixits i més endavant una gran fàbrica on es feia tot el procés tèxtil: aquí hi entraven bales de cotó, que venien de Sud-amèrica, i en sortien metres i metres de teles. Fins i tot durant una temporada, en van sortir peces confeccionades. I les portàvem on fos, teníem camions propis i fins i tot un vagó de tren!\n\nTot això va portar molta gent cap aquí. Gent que buscava treball i que va trobar feina en aquesta fàbrica i d’altres de Granollers. Als anys cinquanta van començar a venir els primers, els més valents, perquè venien d’amagat, arribaven en tren, a l’estació de França de Barcelona, i al principi els detenien si els veia la policia. Venien de la resta d’Espanya i s’instal·laven a Granollers o rodalia. No hi havia cases per ells, i a alguns no els va quedar més remei que viure en barraques.\n\nPerò les fàbriques necessitaven treballadors i això era una oportunitat per a tothom per prosperar. Es van construir habitatges, edificis nous, fins i tot un barri sencer a tocar de la fàbrica.\n\nEls primers van poder anar portant la família, els amics i els coneguts del poble. Molts venien de Cazorla, prop de Jaén, venien de pagès i s’adaptaven bé a la feina cansada de la fàbrica.\n\nElls aprenien català i nosaltres apreníem danses “regionales”! Tots es van convertir en granollerins i ara ja són d’aquí!",
-      "es": "Esta es la calle de la hilatura, un lugar con mucha historia que contar. La fábrica la fundó el señor Josep Umbert y, cuando murió, la continuó su hermana, Maria. Nacieron en Sant Feliu de Codines, sus padres eran campesinos, que pudieron ahorrar y enviar a sus hijos a estudiar a Barcelona. Al principio fue una pequeña fábrica allí mismo, en Sant Feliu de Codines y más tarde la trasladaron aquí. Es normal, Granollers está muy bien comunicado.\n\nCuando el señor Umbert compró este terreno, ¡todo esto eran campos! La mayoría de la gente eran labradores, con lo justo para comer, y pocos había que se embarcasen en montar una fábrica.\n\nEl señor Umbert era un hombre con las ideas claras y vio la oportunidad de hacer crecer su negocio, pero como la hormiga: laborando poco a poco.\n\nAsí, de un pequeño taller pasó a ser una pequeña fábrica de tejidos y luego más tarde una gran fábrica en la que se hacía todo el proceso textil: aquí entraban pacas de algodón, que venían de América del Sur, y salían metros y metros de tela. Hasta hubo una temporada, que de aquí salian prendas confeccionadas. ¡Y las llevábamos a cualquier lugar, teníamos nuestros propios camiones y hasta un vagón de tren!\n\nLa fábrica atrajo gente, faltaba mano de obra. Aquí vino gente en busca de trabajo y lo encontró en esta fábrica y en otras de Granollers. Allá por los años 50 llegaron los primeros, fueron valientes, ya que venían a escondidas. Llegaban en tren a la estación de Francia de Barcelona, y si los veía la policía, eran detenidos. Vinieron de otras regiones de España y se instalaron en Granollers o cercanías. No había casas para ellos, y a algunos no les quedó otra que vivir en chabolas.\n\nLas fábricas necesitaban obreros y aquello fue una oportunidad para prosperar. Se construyeron viviendas, edificios nuevos, incluso un barrio entero junto a la fábrica.\n\nMás tarde, los primeros obreros pudieron traer de su pueblo a la familia, los amigos y los conocidos. Muchos vinieron de Cazorla, cerca de Jaén, eran labradores y se adaptaron bien al duro trabajo de la fábrica.\n\n¡Ellos aprendían catalán y nosotros aprendíamos danzas “regionales”! ¡Ahora ya son de Granollers!",
-      "fr": "Nous nous trouvons maintenant dans la rue de la filature, un endroit chargé d’histoire. L'usine a été créée par M. Josep Umbert et, à sa mort, elle a été reprise par sa sœur Maria. Ils étaient originaires de Sant Feliu de Codines, et leurs parents étaient des agriculteurs et des cardeurs qui avaient réussi à économiser suffisamment d'argent pour envoyer leurs enfants étudier à Barcelone. Ils ont commencé avec une petite usine à Sant Feliu de Codines, puis ils se sont installés ici. C'est normal, Granollers est très bien desservie.\n\nLorsque M. Umbert a acheté ce terrain, il n'y avait que des champs ! La plupart des gens étaient des agriculteurs, avec juste de quoi manger, et peu osaient se lancer dans la construction d'une usine. M. Umbert était un homme visionnaire et il a vu l'opportunité de développer progressivement son entreprise.\n\nC'est ainsi que d'un petit atelier, on est passé à une petite usine de tissage, puis à une grande usine où tout le processus textile était réalisé : les balles de coton arrivaient d'Amérique du sud et nous en faisions des mètres et des mètres de tissu. Pendant un certain temps, nous avons même produit des vêtements. Et nous les transportions partout, avec nos propres camions et même un wagon de train !\n\nTout cela a attiré beaucoup de monde ici. Des gens qui cherchaient du travail et qui en ont trouvé dans cette usine ou dans d'autres à Granollers. Les premiers sont arrivés dans les années 50, ils étaient courageux car ils arrivaient clandestinement en train, à la gare de France de Barcelone, et au début, si la police les voyait, ils étaient arrêtés. Ils venaient de toute l'Espagne et s'installaient à Granollers ou dans les environs. Il n'y avait pas de logements pour eux et certains n'avaient d'autre choix que de vivre dans des cabanes.\n\nMais les usines avaient besoin de travailleurs et c'était l'occasion pour tout le monde de prospérer. Des maisons ont été construites, de nouveaux immeubles, et même tout un quartier à deux pas de l'usine.\n\nLes premiers travailleurs ont pu faire venir leur famille, leurs amis et leurs connaissances. Beaucoup d'entre eux venaient de Cazorla, près de Jaén. Ils étaient agriculteurs et se sont très bien adaptés au travail fatigant de l'usine.\n\nIls ont appris le catalan et nous avons appris toutes ces danses régionales ! Ils sont tous devenus de véritables « Granollerins » et aujourd'hui, ils font partie de la population locale !",
+      "ca": "Som al carrer de la Filatura, un lloc que té molta història. La fàbrica la va començar el senyor Josep Umbert i, quan va morir, la va continuar la seva germana, la Maria. Eren fills de Sant Feliu de Codines,  els seus pares eren pagesos i paraires, que van poder estalviar per enviar els fills a estudiar a Barcelona. Van començar amb una petita fàbrica a Sant Feliu de Codines mateix i més endavant la van traslladar aquí. És normal, Granollers està molt ben comunicat.\n\nQuan el  senyor Umbert va comprar aquest terreny, tot això eren camps! La gent feia de pagès per poder menjar, i pocs s’embrancaven a fer coses tan grosses com muntar una fàbrica.\n\nEl senyor Umbert era un home visionari i va veure l'oportunitat de fer créixer el negoci, però com una formigueta: anar fent a poc a poc.\n\nÉs així que d’un petit taller va passar a ser una petita fàbrica de teixits i més endavant una gran fàbrica on es feia tot el procés tèxtil: aquí hi entraven bales de cotó, que venien de Sud-amèrica, i en sortien metres i metres de teles. Fins i tot durant una temporada, en van sortir peces confeccionades. I les portàvem on fos, teníem camions propis i fins i tot un vagó de tren!\n\nTot això va portar molta gent cap aquí. Gent que buscava treball i que va trobar feina en aquesta fàbrica i d’altres de Granollers. Als anys cinquanta van començar a venir els primers, els més valents, perquè venien d’amagat, arribaven en tren, a l’estació de França de Barcelona, i al principi els detenien si els veia la policia. Venien de la resta d’Espanya i s’instal·laven a Granollers o rodalia. No hi havia cases per ells, i a alguns no els va quedar més remei que viure en barraques.\n\nPerò les fàbriques necessitaven treballadors i això era una oportunitat per a tothom per prosperar. Es van construir habitatges, edificis nous, fins i tot un barri sencer a tocar de la fàbrica.\n\nEls primers van poder anar portant la família, els amics i els coneguts del poble. Molts venien de Cazorla, prop de Jaén, venien de pagès i s’adaptaven bé a la feina cansada de la fàbrica.\n\nElls aprenien català i nosaltres apreníem danses “regionales”! Tots es van convertir en granollerins i ara ja són d’aquí!",
+      "es": "Esta es la calle de la Hilatura, un lugar con mucha historia que contar. La fábrica la fundó el señor Josep Umbert y, cuando murió, la continuó su hermana, Maria. Nacieron en Sant Feliu de Codines, sus padres eran campesinos, que pudieron ahorrar y enviar a sus hijos a estudiar a Barcelona. Al principio fue una pequeña fábrica allí mismo, en Sant Feliu de Codines y más tarde la trasladaron aquí. Es normal, Granollers está muy bien comunicado.\n\nCuando el señor Umbert compró este terreno, ¡todo esto eran campos! La mayoría de la gente eran labradores, con lo justo para comer, y pocos había que se embarcasen en montar una fábrica.\n\nEl señor Umbert era un hombre con las ideas claras y vio la oportunidad de hacer crecer su negocio, pero como la hormiga: laborando poco a poco.\n\nAsí, de un pequeño taller pasó a ser una pequeña fábrica de tejidos y luego más tarde una gran fábrica en la que se hacía todo el proceso textil: aquí entraban pacas de algodón, que venían de América del Sur, y salían metros y metros de tela. Hasta hubo una temporada, que de aquí salian prendas confeccionadas. ¡Y las llevábamos a cualquier lugar, teníamos nuestros propios camiones y hasta un vagón de tren!\n\nLa fábrica atrajo gente, faltaba mano de obra. Aquí vino gente en busca de trabajo y lo encontró en esta fábrica y en otras de Granollers. Allá por los años 50 llegaron los primeros, fueron valientes, ya que venían a escondidas. Llegaban en tren a la estación de Francia de Barcelona, y si los veía la policía, eran detenidos. Vinieron de otras regiones de España y se instalaron en Granollers o cercanías. No había casas para ellos, y a algunos no les quedó otra que vivir en chabolas.\n\nLas fábricas necesitaban obreros y aquello fue una oportunidad para prosperar. Se construyeron viviendas, edificios nuevos, incluso un barrio entero junto a la fábrica.\n\nMás tarde, los primeros obreros pudieron traer de su pueblo a la familia, los amigos y los conocidos. Muchos vinieron de Cazorla, cerca de Jaén, eran labradores y se adaptaron bien al duro trabajo de la fábrica.\n\n¡Ellos aprendían catalán y nosotros aprendíamos danzas “regionales”! ¡Ahora ya son de Granollers!",
+      "fr": "Nous nous trouvons maintenant dans la rue de la Filature, un endroit chargé d’histoire. L'usine a été créée par M. Josep Umbert et, à sa mort, elle a été reprise par sa sœur Maria. Ils étaient originaires de Sant Feliu de Codines, et leurs parents étaient des agriculteurs et des cardeurs qui avaient réussi à économiser suffisamment d'argent pour envoyer leurs enfants étudier à Barcelone. Ils ont commencé avec une petite usine à Sant Feliu de Codines, puis ils se sont installés ici. C'est normal, Granollers est très bien desservie.\n\nLorsque M. Umbert a acheté ce terrain, il n'y avait que des champs ! La plupart des gens étaient des agriculteurs, avec juste de quoi manger, et peu osaient se lancer dans la construction d'une usine. M. Umbert était un homme visionnaire et il a vu l'opportunité de développer progressivement son entreprise.\n\nC'est ainsi que d'un petit atelier, on est passé à une petite usine de tissage, puis à une grande usine où tout le processus textile était réalisé : les balles de coton arrivaient d'Amérique du sud et nous en faisions des mètres et des mètres de tissu. Pendant un certain temps, nous avons même produit des vêtements. Et nous les transportions partout, avec nos propres camions et même un wagon de train !\n\nTout cela a attiré beaucoup de monde ici. Des gens qui cherchaient du travail et qui en ont trouvé dans cette usine ou dans d'autres à Granollers. Les premiers sont arrivés dans les années 50, ils étaient courageux car ils arrivaient clandestinement en train, à la gare de France de Barcelone, et au début, si la police les voyait, ils étaient arrêtés. Ils venaient de toute l'Espagne et s'installaient à Granollers ou dans les environs. Il n'y avait pas de logements pour eux et certains n'avaient d'autre choix que de vivre dans des cabanes.\n\nMais les usines avaient besoin de travailleurs et c'était l'occasion pour tout le monde de prospérer. Des maisons ont été construites, de nouveaux immeubles, et même tout un quartier à deux pas de l'usine.\n\nLes premiers travailleurs ont pu faire venir leur famille, leurs amis et leurs connaissances. Beaucoup d'entre eux venaient de Cazorla, près de Jaén. Ils étaient agriculteurs et se sont très bien adaptés au travail fatigant de l'usine.\n\nIls ont appris le catalan et nous avons appris toutes ces danses régionales ! Ils sont tous devenus de véritables « Granollerins » et aujourd'hui, ils font partie de la population locale !",
       "en": "We’re on the weavers’ street now, and this is a place with lots of history. Mr Josep Umbert started the factory, and when he died his sister Maria took over. They were from a village called Sant Feliu de Codines, and their parents were farmers and wool weavers who managed to save enough money to send their children to school in Barcelona. They started out with a small factory in Sant Feliu de Codines itself, and then later they moved here. Completely understandable, because Granollers has really good transport links.\n\nWhen Mr Umbert bought this land, it was all fields! People worked the land to be able to put food on the table, and there weren’t many who could do something on such a grand scale as setting up a factory. Mr Umbert was a man of vision, and he saw a chance to grow his business, but he did gradually, bit by bit, not all at once.\n\nThat’s how a small workshop turned into a small factory and then a big factory that did the whole textile process. Here there used to be bales of cotton that came in from South America, we go yards and yards of fabric out of them. For a time we even produced ready-made garments. And we delivered them to our customers too, we had our own trucks and even a train carriage!\n\nAll this drew lots of people here. People looking for work who found jobs in this factory, or in others in Granollers. The first arrived in the 50s - they were the really brave ones. They’d arrive at Barcelona’s Estació de França by train as secretly as possible - in the beginning they were stopped if the police caught sight of them. They came from all over the rest of Spain and settled in Granollers or in the surrounding area. There was no housing for them, so some had no choice and were forced to live in shacks.\n\nBut the factories needed workers, and there were opportunities for everyone to prosper. Homes were built, new buildings, even a whole neighbourhood a stone’s throw from the factory.\n\nThe first were able to bring family, friends and acquaintances from their villages. A lot of people came from Cazorla near Jaén - they were farmers, and they adapted really well to the tiring work at the factory.\n\nThey learned to speak Catalan, and we learned all those regional dances! All of them became ‘Granollerins’, and now they’re locals!"
      },
      "audio": {
@@ -1811,10 +1864,10 @@
     {
      "id": "sereno-6",
      "nom": {
-      "ca": "La plaça del cotó",
+      "ca": "La plaça del Cotó",
       "es": "Plaza del Algodón",
       "en": "The Cotton Square",
-      "fr": "La Place du Coton"
+      "fr": "La place du Coton"
      },
      "lat": 41.602033,
      "lon": 2.28373,
@@ -1905,7 +1958,7 @@
     {
      "id": "sereno-8",
      "nom": {
-      "ca": "La plaça dels recanvis",
+      "ca": "La plaça dels Recanvis",
       "es": "Plaza de los Repuestos",
       "en": "The Parts Section",
       "fr": "La section des pièces de rechange"
@@ -2025,10 +2078,10 @@
    "zona": "centre",
    "color": "#1B3A72",
    "promo": {
-    "ca": "Un clàssic de la ciutat",
-    "es": "Un clásico de la ciudad",
-    "en": "A classic of the city",
-    "fr": "Un classique de la ville"
+    "ca": "Memòria històrica de la ciutat",
+    "es": "Memoria histórica de la ciudad",
+    "en": "The city's historical memory",
+    "fr": "La mémoire historique de la ville"
    },
    "foto": {
     "src": "fotos/bombardejada/portada.jpg",
